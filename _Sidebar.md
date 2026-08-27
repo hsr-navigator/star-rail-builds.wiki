@@ -22,7 +22,7 @@
     <summary>BUILDS</summary>
     <ol>
         <li><a href="https://github.com/coffinn/star-rail-builds/wiki/Light-Cones">Light Cones</a></li>
-        <details>
+        <details open>
             <summary>Stats</summary>
             <ol>
                 <li><a href="https://github.com/coffinn/star-rail-builds/wiki/Recommended-Stats">Recommended Stats</a></li>
