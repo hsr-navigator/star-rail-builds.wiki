@@ -1,6 +1,6 @@
 # Table of Contents
 ### foobar
-[Relics](#Relics)  
+[Relics](#relics)  
 [bar](#bar)  
 
 ### foobar2
