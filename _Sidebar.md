@@ -11,7 +11,7 @@
 </details>
 <details open>
     <summary>
-        <a href="https://github.com/coffinn/star-rail-builds/wiki/Character-Data">CHARACTER</a>
+        <a href="https://github.com/coffinn/star-rail-builds/wiki/Data">Data</a>
     </summary>
     <ol>
         <li><a href="https://github.com/coffinn/star-rail-builds/wiki/Toughness-Break">Toughness Break</a></li>
