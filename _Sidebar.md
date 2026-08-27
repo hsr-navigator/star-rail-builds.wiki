@@ -6,11 +6,14 @@
 2. [Adding Translation](https://github.com/coffinn/star-rail-builds/wiki/Adding-Translations)
 ***
 
-### Data
+## Data
+1. ### Character
+    1. [Traces](https://github.com/coffinn/star-rail-builds/wiki/Traces)
+    2. [Memosprite](https://github.com/coffinn/star-rail-builds/wiki/Remembrance-Memosprite)
 1. [Relics]()
 2. [bar](#bar)  
 
 ***
 
-### Builds
+## Builds
 1. [Light Cones](https://github.com/coffinn/star-rail-builds/wiki/Light-Cones)
