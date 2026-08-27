@@ -9,6 +9,7 @@
 <details open>
     <summary>CHARACTER</summary>
     <ol>
+        <li><a href="https://github.com/coffinn/star-rail-builds/wiki/Toughness-Break">Toughness Break</li>
         <li><a href="https://github.com/coffinn/star-rail-builds/wiki/Traces">Traces</a></li>
         <li><a href="https://github.com/coffinn/star-rail-builds/wiki/Remembrance-Memosprite">Memosprite</a></li>
         <li><a href="https://github.com/coffinn/star-rail-builds/wiki/Global-Passive">Global Passive</a></li>
