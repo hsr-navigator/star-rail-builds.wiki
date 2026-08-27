@@ -17,7 +17,7 @@
 </details>
 
 <details open>
-    <summary>Builds</summary>
+    <summary>BUILDS</summary>
     <ol>
         <li><a href="https://github.com/coffinn/star-rail-builds/wiki/Light-Cones">Light Cones</a></li>
         <li>Stats
