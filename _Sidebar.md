@@ -9,7 +9,7 @@
     </ol>
 </details>
 <details open>
-    <summary>CHARACTER</summary>
+    <summary><a href="https://github.com/coffinn/star-rail-builds/wiki/Character-Data">CHARACTER</a></summary>
     <ol>
         <li><a href="https://github.com/coffinn/star-rail-builds/wiki/Toughness-Break">Toughness Break</a></li>
         <li><a href="https://github.com/coffinn/star-rail-builds/wiki/Traces">Traces</a></li>
