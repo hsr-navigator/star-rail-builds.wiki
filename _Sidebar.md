@@ -6,6 +6,7 @@
     <ol>
         <li><a href="https://github.com/coffinn/star-rail-builds/wiki/Local-Setup-and-Testing">Local Setup and Testing</a></li>
         <li><a href="https://github.com/coffinn/star-rail-builds/wiki/Adding-Translations">Adding Translation</a></li>
+        <li><a href="https://github.com/coffinn/star-rail-builds/wiki/Character-Kit-Translation-Quick-Reference">Character-Kit-Translation-Quick-Reference</a></li>
     </ol>
 </details>
 <details open>
