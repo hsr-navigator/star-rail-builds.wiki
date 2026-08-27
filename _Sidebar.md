@@ -7,9 +7,10 @@
 ***
 
 ### Data
-1. [Relics](https://github.com/coffinn/star-rail-builds/wiki/Relics)
+1. [Relics]()
 2. [bar](#bar)  
 
 ***
 
 ### Builds
+1. [Light Cones](https://github.com/coffinn/star-rail-builds/wiki/Light-Cones)
