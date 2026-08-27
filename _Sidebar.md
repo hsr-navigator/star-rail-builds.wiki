@@ -27,6 +27,7 @@
     <ol>
         <li><a href="https://github.com/coffinn/star-rail-builds/wiki/Build-Notes">Build Notes</a></li>
         <li><a href="https://github.com/coffinn/star-rail-builds/wiki/Light-Cones">Light Cones</a></li>
+        <li><a href="https://github.com/coffinn/star-rail-builds/wiki/Relic-Sets">Relic Sets</a></li>
         <details open>
             <summary>Stats</summary>
             <ol>
