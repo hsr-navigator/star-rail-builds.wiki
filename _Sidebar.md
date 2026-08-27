@@ -6,7 +6,7 @@
 2. [Adding Translation](https://github.com/coffinn/star-rail-builds/wiki/Adding-Translations)
 
 ## Data
-<details>
+<details open>
     <summary>CHARACTER</summary>
     <ol>
         <li><a href="https://github.com/coffinn/star-rail-builds/wiki/Traces">Traces</a></li>
@@ -14,14 +14,17 @@
         <li><a href="https://github.com/coffinn/star-rail-builds/wiki/Global-Passive">Global Passive</a></li>
         <li><a href="https://github.com/coffinn/star-rail-builds/wiki/Elation-Abilities">Elation Abilities</a></li>
     </ol>
-1. [Relics]()
-2. [bar](#bar)  
 </details>
 
-<details>
-## Builds
-1. [Light Cones](https://github.com/coffinn/star-rail-builds/wiki/Light-Cones)
-2. ### Stats
-    1. [Recommended Stats](https://github.com/coffinn/star-rail-builds/wiki/Recommended-Stats)
-    2. [Relic Mainstats](https://github.com/coffinn/star-rail-builds/wiki/Relic-Mainstats)
+<details open>
+    <summary>Builds</summary>
+    <ol>
+        <li><a href="https://github.com/coffinn/star-rail-builds/wiki/Light-Cones">Light Cones</a></li>
+        <li>Stats
+        <ol>
+            <li><a href="https://github.com/coffinn/star-rail-builds/wiki/Recommended-Stats">Recommended Stats</a></li>
+            <li><a href="https://github.com/coffinn/star-rail-builds/wiki/Relic-Mainstats"</a>Relic Mainstats</li>
+        </ol>
+        </li>
+    </ol>
 </details>
