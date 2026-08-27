@@ -4,7 +4,6 @@
 ### Getting Started
 1. [Local Setup and Testing](https://github.com/coffinn/star-rail-builds/wiki/Local-Setup-and-Testing)
 2. [Adding Translation](https://github.com/coffinn/star-rail-builds/wiki/Adding-Translations)
-***
 
 ## Data
 1. ### Character
@@ -14,8 +13,6 @@
     4. [Elation Abilities](https://github.com/coffinn/star-rail-builds/wiki/Elation-Abilities)
 1. [Relics]()
 2. [bar](#bar)  
-
-***
 
 ## Builds
 1. [Light Cones](https://github.com/coffinn/star-rail-builds/wiki/Light-Cones)
