@@ -1,11 +1,13 @@
 # Table of Contents
 [Home](https://github.com/coffinn/star-rail-builds/wiki)
 
-### Getting Started
-1. [Local Setup and Testing](https://github.com/coffinn/star-rail-builds/wiki/Local-Setup-and-Testing)
-2. [Adding Translation](https://github.com/coffinn/star-rail-builds/wiki/Adding-Translations)
-
-## Data
+<details open>
+    <summary>Getting Started</summary>
+    <ol>
+        <li><a href="https://github.com/coffinn/star-rail-builds/wiki/Local-Setup-and-Testing">Local Setup and Testing</a></li>
+        <li><a href="https://github.com/coffinn/star-rail-builds/wiki/Adding-Translations">Adding Translation</a></li>
+    </ol>
+</details>
 <details open>
     <summary>CHARACTER</summary>
     <ol>
