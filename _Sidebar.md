@@ -3,6 +3,7 @@
 
 ### Getting Started
 1. [Local Setup and Testing](https://github.com/coffinn/star-rail-builds/wiki/Local-Setup-and-Testing)
+2. [Adding Translation](https://github.com/coffinn/star-rail-builds/wiki/Adding-Translations)
 ***
 
 ### Relics
