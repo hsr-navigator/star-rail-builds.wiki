@@ -11,6 +11,7 @@
     1. [Traces](https://github.com/coffinn/star-rail-builds/wiki/Traces)
     2. [Memosprite](https://github.com/coffinn/star-rail-builds/wiki/Remembrance-Memosprite)
     3. [Global Passive](https://github.com/coffinn/star-rail-builds/wiki/Global-Passive)
+    4. [Elation Abilities](https://github.com/coffinn/star-rail-builds/wiki/Elation-Abilities)
 1. [Relics]()
 2. [bar](#bar)  
 
