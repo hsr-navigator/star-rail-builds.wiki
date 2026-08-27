@@ -19,3 +19,6 @@
 
 ## Builds
 1. [Light Cones](https://github.com/coffinn/star-rail-builds/wiki/Light-Cones)
+2. ### Stats
+    1. [Recommended Stats](https://github.com/coffinn/star-rail-builds/wiki/Recommended-Stats)
+    2. [Relic Mainstats](https://github.com/coffinn/star-rail-builds/wiki/Relic-Mainstats)
