@@ -22,11 +22,12 @@
     <summary>BUILDS</summary>
     <ol>
         <li><a href="https://github.com/coffinn/star-rail-builds/wiki/Light-Cones">Light Cones</a></li>
-        <li>Stats
-        <ol>
-            <li><a href="https://github.com/coffinn/star-rail-builds/wiki/Recommended-Stats">Recommended Stats</a></li>
-            <li><a href="https://github.com/coffinn/star-rail-builds/wiki/Relic-Mainstats"</a>Relic Mainstats</li>
-        </ol>
-        </li>
+        <details>
+            <summary>Stats</summary>
+            <ol>
+                <li><a href="https://github.com/coffinn/star-rail-builds/wiki/Recommended-Stats">Recommended Stats</a></li>
+                <li><a href="https://github.com/coffinn/star-rail-builds/wiki/Relic-Mainstats"</a>Relic Mainstats</li>
+            </ol>
+        </details>
     </ol>
 </details>
