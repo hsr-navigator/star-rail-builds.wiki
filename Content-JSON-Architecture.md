@@ -3,6 +3,16 @@
 This folder documents the expected shape of the JSON files under `src/content`.
 These files are for contributor to read and understand how the JSONs must be written for it to be interpreted and displayed properly on the website.
 
+> [!important]
+> Data and i18n Files
+> Shared gameplay data lives in [`src/data`](../src/data). Use it for reusable
+weapon data and artifact set effects. **Do not put build rankings or build notes**
+**there.**
+
+| Table of Contents|
+|-|
+| [Folder Layout](#folder-layout) 
+
 ## Folder Layout
 
 Character content is organized by element, rarity, character slug, then build
@@ -164,26 +174,6 @@ For example, light cone notes render under `Regarding Light Cone Choices:`, reli
 notes render under `Regarding Relic Choices:`, and trace notes render under
 `Regarding Trace Choices:`.
 
-## What To Edit
-
-- Use [metadata.md](./metadata.md) for character images, weapon type, and
-  update version.
-- Use [build-notes.md](./build-notes.md) for the build title, best-build badge,
-  build-wide notes, and calculation credits.
-- Use [light-cones.md](./light-cones.md) for ranked light cones and conditional light cones.
-- Use [relic-sets.md](./artifacts-sets.md) for relic set rankings and
-  conditional relic sets.
-- Use [relic-mainstats.md](./artifacts-mainstats.md) for body, feet, planar sphere, and link rope main stats.
-- Use [relic-substats.md](./artifacts-substats.md) for substat priority.
-- Use [traces.md](./talents.md) for trace priority.
-- You can copy the content of [json-base](./json-base) to have a pre-made structure for the different jsons
-
-## Data and i18n Files
-
-Shared gameplay data lives in [`src/data`](../src/data). Use it for reusable
-weapon data and artifact set effects. Do not put build rankings or build notes
-there.
-
 ## i18n Dictionary Files
 
 Each language folder must contain these translation dictionaries:
@@ -238,13 +228,3 @@ standard keybind legend popover:
 
 The text inside the marker is what readers see. The popover text is translated
 from the selected site language when available and falls back to English.
-
-## File Guides
-
-- [metadata.md](./metadata.md)
-- [build-notes.md](./build-notes.md)
-- [light-cones.md](./light-cones.md)
-- [relic-sets.md](./relic-sets.md)
-- [relic-mainstats.md](./relic-mainstats.md)
-- [relic-substats.md](./relic-substats.md)
-- [traces.md](./traces.md)
