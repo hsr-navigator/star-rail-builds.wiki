@@ -2,7 +2,9 @@
 [Home](https://github.com/coffinn/star-rail-builds/wiki)
 
 <details open>
-    <summary>Getting Started</summary>
+    <summary>
+        <a href="https://github.com/coffinn/star-rail-builds/wiki/Getting-Started">Getting Started</a>
+    </summary>
     <ol>
         <li><a href="https://github.com/coffinn/star-rail-builds/wiki/Local-Setup-and-Testing">Local Setup and Testing</a></li>
     </ol>
