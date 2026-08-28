@@ -1,5 +1,11 @@
 # Character Kit Translation Quick Reference
 
+> [!important]
+> **Translate what the player reads, do not translate what the code uses.**
+> 
+> **These files should contain translated text only**. All gameplay numbers (scaling arrays, IDs, levels, Energy values, Break values, etc.) stays in `src/data/characters/<unit>.json`
+
+
 Character-specific kit translations go in:
 
 ```text
@@ -11,15 +17,6 @@ Example:
 ```text
 src/i18n/ru/character-kits/silver-wolf.json
 ```
-
-These files should contain **translated text only**.
-All gameplay numbers, scaling arrays, IDs, levels, Energy values, Break values, etc. stay in:
-
-```text
-src/data/characters/<unit>.json
-```
-
----
 
 ## Golden Rule
 
@@ -54,7 +51,7 @@ src/data/characters/<unit>.json
 
 ---
 
-# Placeholders
+## Placeholders
 
 Placeholders inside descriptions **must remain exactly the same**.
 
@@ -97,7 +94,7 @@ The website uses the placeholder ID to insert the correct scaling value.
 
 ---
 
-# Abilities
+## Abilities
 
 Example:
 
@@ -157,7 +154,7 @@ for Basic ATK / Skill / Ultimate / Talent / Technique.
 
 ---
 
-# Alternate Ability Variants
+## Alternate Ability Variants
 
 If an ability has variants:
 
@@ -193,29 +190,23 @@ If an ability has variants:
 }
 ```
 
-## Important
-
-The `variants` array must stay in the **same order** as the original character JSON.
-
-If the English character data has:
-
-```text
-Variant 1 = Normal
-Variant 2 = Enhanced
-```
-
-the translation file must keep:
-
-```text
-Translation entry 1 = Normal
-Translation entry 2 = Enhanced
-```
-
-Do not reorder them.
+> [!warning]
+> The `variants` array must stay in the **same order** as the original character JSON.
+> If the English character data has:
+> ```text
+> Variant 1 = Normal
+> Variant 2 = Enhanced
+> ```
+> the translation file must keep:
+> ```text
+> Translation entry 1 = Normal
+> Translation entry 2 = Enhanced
+> ```
+> Do not reorder them.
 
 ---
 
-# Major Traces
+## Major Traces
 
 Translate the name and description.
 
@@ -242,13 +233,8 @@ Keep the Ascension IDs unchanged:
 }
 ```
 
-Do not change:
-
-```text
-"2"
-"4"
-"6"
-```
+> [!warning]
+> Do not change the keys.
 
 ---
 
@@ -292,15 +278,12 @@ Use the Eidolon number as the ID:
 }
 ```
 
-Do not change the keys:
-
-```text
-1–6
-```
+> [!warning]
+> Do not change the keys
 
 ---
 
-# Stat Bonuses
+## Stat Bonuses
 
 Translate only the displayed stat name.
 
@@ -322,17 +305,10 @@ Example:
 }
 ```
 
-## Important
-
-Keep the entries in the **same order** as:
-
-```text
-src/data/characters/<unit>.json
-```
-
-The translation is matched by array position.
-
-Do not copy the stat values into the translation file.
+> [!warning]
+> Keep the entries in the **same order** as `src/data/characters/<unit>.json`, the translation is matched by array position.
+>
+> Do not copy the stat values into the translation file.
 
 ---
 
@@ -580,9 +556,3 @@ Before committing a character-kit translation:
 * [ ] Only user-visible text was translated.
 * [ ] JSON syntax is valid.
 * [ ] `npm run build` passes.
-
-## Simplest rule to remember
-
-**Translate what the player reads.**
-
-**Do not translate what the code uses.**
