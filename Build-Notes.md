@@ -6,10 +6,6 @@ badge, build-level editorial notes, and optional calculation credits.
 ```txt
 src/content/<type>/<rarity>/<character>/<build>/build-notes.json
 ```
-| Table of Contents|
-|-|
-| [Expected Shape](#expected-shape)
-| [Fields](#fields)
 
 ## Expected Shape
 
