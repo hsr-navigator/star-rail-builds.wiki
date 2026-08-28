@@ -2,6 +2,8 @@
 
 This guide covers installing Node.js, checking that npm is available, installing project dependencies, and running the main local test commands.
 
+[Install Node.js](#1.-Install-Node.js)
+
 ## 1. Install Node.js
 
 Download and install the current **LTS** version of Node.js from the official Node.js website:
@@ -9,11 +11,10 @@ Download and install the current **LTS** version of Node.js from the official No
 ```text
 https://nodejs.org/
 ```
-
-Node.js includes **npm**, so you normally do not need to install npm separately.
-
 After installation, close and reopen your terminal or VS Code so the new commands are available.
 
+> [!note]
+> Node.js includes **npm**, so you normally do not need to install npm separately.
 ## 2. Check Node.js and npm
 
 Open a terminal and run:
@@ -77,7 +78,8 @@ This checks the project's content files for problems such as invalid JSON, incor
 
 If validation succeeds, the command should finish without an error.
 
-Fix any reported validation errors before submitting your changes.
+> [!important]
+> Fix any reported validation errors before submitting your changes.
 
 ## 5. Test the Production Build
 
@@ -87,9 +89,7 @@ Run:
 npm run build
 ```
 
-This performs the full production build.
-
-Use this before submitting changes to make sure the website can build successfully.
+This performs the full production build. Use this before submitting changes to make sure the website can build successfully.
 
 A successful build should complete without errors.
 
@@ -148,3 +148,5 @@ npm run validate
 npm run build
 npm run dev
 ```
+
+[top](#local-setup-and-testing)
