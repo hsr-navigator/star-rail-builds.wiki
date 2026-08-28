@@ -80,7 +80,7 @@ Edit this folder when you need to add or fix reusable gameplay data, such as:
 - an incorrect relic set rarity;
 - a new character, light cone, or relic set used by build content.
 
-Use the item image commands above when that ID also needs a local image.
+Use the [item image commands](https://github.com/coffinn/star-rail-builds/wiki/Assets#item-images) when that ID also needs a local image.
 
 > [!important]
 > Do not edit this folder for build rankings, character notes, or translation-only
