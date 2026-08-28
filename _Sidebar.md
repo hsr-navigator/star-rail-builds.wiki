@@ -40,7 +40,7 @@
             </details>
         </li>
         <li><a href="https://github.com/coffinn/star-rail-builds/wiki/Light-Cone-Data">Light Cone Data</a></li>
-        <li>relics</li>
+        <li><a href="https://github.com/coffinn/star-rail-builds/wiki/Relic-Data">Relic Data</a></li>
     </ol>
 </details>
 
