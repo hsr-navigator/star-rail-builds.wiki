@@ -18,9 +18,10 @@ This guide covers installing Node.js, checking that npm is available, installing
 
 1. ## Install Node js
 
-Download and install the current **LTS** version of Node.js from the official Node.js [website](https://nodejs.org/en/download).
+Download and install the current **LTS** version of Node.js from the official Node.js [website](https://nodejs.org/en/download). 
 
-After installation, close and reopen your terminal or VS Code so the new commands are available.
+> [!tip]
+> After installation, close and reopen your terminal or VS Code so the new commands are available.
 
 > [!note]
 > Node.js includes **npm**, so you normally do not need to install npm separately.
@@ -80,10 +81,8 @@ npm run validate
 
 This checks the project's content files for problems such as invalid JSON, incorrect references, invalid IDs, or other supported content-validation errors.
 
-If validation succeeds, the command should finish without an error.
-
 > [!important]
-> Fix any reported validation errors before submitting your changes.
+> If validation succeeds, the command should finish without an error. Fix any reported validation errors before submitting your changes.
 
 5. ## Test the Production Build
 
@@ -95,7 +94,8 @@ npm run build
 
 This performs the full production build. Use this before submitting changes to make sure the website can build successfully.
 
-A successful build should complete without errors.
+> [!note]
+> A successful build should complete without errors.
 
 6. ## Run the Development Server
 
