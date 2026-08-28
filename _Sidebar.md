@@ -49,19 +49,26 @@
         <a href="https://github.com/coffinn/star-rail-builds/wiki/Content-JSON-Architecture">Content</a>
     </summary>
     <ol>
-        <li><a href="https://github.com/coffinn/star-rail-builds/wiki/Build-Notes">Build Notes</a></li>
-        <li><a href="https://github.com/coffinn/star-rail-builds/wiki/Light-Cones">Light Cones</a></li>
-        <li><a href="https://github.com/coffinn/star-rail-builds/wiki/Relic-Sets">Relic Sets</a></li>
-        <li><a href="https://github.com/coffinn/star-rail-builds/wiki/Traces">Traces</a></li>
         <li>
         <details open>
-            <summary>Stats</summary>
+            <summary>builds</summary>
             <ol>
-                <li><a href="https://github.com/coffinn/star-rail-builds/wiki/Recommended-Stats">Recommended Stats</a></li>
-                <li><a href="https://github.com/coffinn/star-rail-builds/wiki/Relic-Mainstats"</a>Relic Mainstats</li>
+                <li><a href="https://github.com/coffinn/star-rail-builds/wiki/Build-Notes">Build Notes</a></li>
+                <li><a href="https://github.com/coffinn/star-rail-builds/wiki/Light-Cones">Light Cones</a></li>
+                <li><a href="https://github.com/coffinn/star-rail-builds/wiki/Relic-Sets">Relic Sets</a></li>
+                <li><a href="https://github.com/coffinn/star-rail-builds/wiki/Traces">Traces</a></li>
+                <li>
+                <details open>
+                    <summary>Stats</summary>
+                    <ol>
+                        <li><a href="https://github.com/coffinn/star-rail-builds/wiki/Recommended-Stats">Recommended Stats</a></li>
+                        <li><a href="https://github.com/coffinn/star-rail-builds/wiki/Relic-Mainstats"</a>Relic Mainstats</li>
+                    </ol>
+                </details>
             </ol>
         </details>
         </li>
+        <li>site</li>
     </ol>
 </details>
 
