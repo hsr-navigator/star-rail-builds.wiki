@@ -8,7 +8,7 @@ and artifact set effects.
 
 > [!note]
 > The site combines this data with [`src/i18n`](https://github.com/coffinn/star-rail-builds/wiki/i18n) dictionaries and the build JSONs in
-[`src/content`](https://github.com/coffinn/star-rail-builds/wiki/Content-JSON-Architecture) to display localized names, popovers, and build sections. Matching static item images live separately under [`src/ssets`](https://github.com/coffinn/star-rail-builds/wiki/Assets)
+[`src/content`](https://github.com/coffinn/star-rail-builds/wiki/Content-JSON-Architecture) to display localized names, popovers, and build sections. Matching static item images live separately under [`src/assets`](https://github.com/coffinn/star-rail-builds/wiki/Assets)
 ## Folder Layout
 
 ```txt
@@ -55,20 +55,6 @@ Artifact sets work the same way:
 - `src/data/relics/relic_sets.json` displays rarity and set effects in
   the relic popover.
 - `src/assets/item-assets/relics/<relic-set-id>.webp` displays its image.
-
-
-## Item Images
-
-Download matching WebPs from HoYoWiki with:
-
-```sh
-npm run download:character-assets -- <character-id>
-npm run download:light-cone-assets -- <light-cone-id>
-npm run download:relic-assets -- <relic-id>
-```
-
-Both commands also accept `--all`, `--file <path>`, `--force`, and `--dry-run`.
-The downloaded files are written to the matching `src/assets/item-assets` folder.
 
 ## Localization Rules
 
