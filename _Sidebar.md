@@ -49,3 +49,9 @@
         </details>
     </ol>
 </details>
+
+<details>
+    <summary>
+        <a href="https://github.com/coffinn/star-rail-builds/wiki/Assets"> Assets</a>
+    </summary>
+</details>
