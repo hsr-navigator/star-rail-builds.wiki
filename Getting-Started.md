@@ -11,11 +11,11 @@ If you are unfamiliar with GIT and Github please use the following sources as re
 * **Do not translate folder names or IDs**. Translate the visible name in src/i18n/<lang>/*.json.
 * **English is the fallback language**. Localized notes should always include an "en" value.
 * **Path and element are separate concepts**. The character folder determines element; metadata.json and character data specify Path.
-```json
-Important legacy warning
-For new Light Cone build files, the top-level key is "light_cones".
-Do not copy the legacy "weapons" key from older examples. The validator expects "light_cones".
-```
+
+> [!warning]
+> Important legacy warning
+For new Light Cone build files, the top-level key is "light_cones". Do not copy the legacy "weapons" key from older examples. The validator expects "light_cones".
+
 ## File Map
 ```txt
 src/
