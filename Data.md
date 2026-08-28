@@ -12,22 +12,17 @@ The site combines this data with `src/i18n` dictionaries and the build JSONs in
 ## Folder Layout
 
 ```txt
-src/data/
+.../src/data/
 |-- characters/
 |   |-- <character-name-1>.json
 |   |-- <character-name-2>.json
 |   |-- <character-name-3>.json
 |   |-- ...
 |-- light-cones/
-|   |-- abundance.json
-|   |-- destruction.json
-|   |-- elation.json
-|   |-- erudition.json
-|   |-- harmony.json
-|   |-- hunt.json
-|   |-- nihility.json
-|   |-- preservation.json
-|   |-- remembrance.json
+|   |-- <path-name-1>.json
+|   |-- <path-name-2>.json
+|   |-- <path-name-3>.json
+|   |-- ...
 |-- relics/
 |   |-- relic_sets.json
 ```
@@ -182,11 +177,12 @@ Edit this folder when you need to add or fix reusable gameplay data, such as:
 
 Use the item image commands above when that ID also needs a local image.
 
-Do not edit this folder for build rankings, character notes, or translation-only
+> [!note]
+> Do not edit this folder for build rankings, character notes, or translation-only
 name changes. Use these folders instead:
-
-- `src/content` for build recommendations and notes.
-- `src/i18n` for translated names and UI labels.
+> 
+> - `src/content` for build recommendations and notes.
+> - `src/i18n` for translated names and UI labels.
 
 ## Important Rules
 
