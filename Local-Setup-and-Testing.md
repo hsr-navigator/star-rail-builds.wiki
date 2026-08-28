@@ -6,7 +6,7 @@ This guide covers installing Node.js, checking that npm is available, installing
 2. [Check Node.js and npm](#Check-node.js-and-npm)
 3. [Install Node.js](#3.-install-project-dependencies)
 
-## 1. Install Node.js
+## Install Node.js
 
 Download and install the current **LTS** version of Node.js from the official Node.js website:
 
@@ -17,7 +17,7 @@ After installation, close and reopen your terminal or VS Code so the new command
 
 > [!note]
 > Node.js includes **npm**, so you normally do not need to install npm separately.
-## 2. Check Node.js and npm
+## Check Node.js and npm
 
 Open a terminal and run:
 
@@ -42,7 +42,7 @@ v24.x.x
 
 If either command says it is not recognized or not found, restart your terminal first. If it still fails, reinstall Node.js and make sure it is added to your system PATH.
 
-## 3. Install Project Dependencies
+## Install Project Dependencies
 
 Open the project folder in VS Code, then open a terminal in the repository root.
 
