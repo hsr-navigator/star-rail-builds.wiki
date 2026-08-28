@@ -2,7 +2,8 @@
 
 Use this structure for Enhanced Skills, Enhanced Basic ATKs, Joint Attacks, transformation abilities, alternate Talent effects, or any other alternate version of a character ability.
 
-> **Core rule:** Alternate abilities go inside the parent ability's `variants` array. They share the parent ability's Trace level slider and do not need their own `min_level`, `max_level`, or `default_level`.
+> [!note]
+> Alternate abilities go inside the parent ability's `variants` array. They share the parent ability's Trace level slider and do not need their own `min_level`, `max_level`, or `default_level`.
 
 ## Basic Structure
 
