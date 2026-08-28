@@ -68,14 +68,12 @@ For example, an Enhanced Skill belongs inside `skill`:
   ]
 }
 ```
-
-## Important Rules
-
-- Do **not** create separate top-level keys such as `skill_enhanced` or `talent_joint`. They will not be displayed.
-- Variants inherit the parent Trace levels, so omit `min_level`, `max_level`, and `default_level` from the variant.
-- A variant can have its own `type`, `name`, `tag`, `energy_gain`, `energy_cost`, `break`, description, and scaling.
-- Each scaling array should contain one value for every level supported by the parent Trace.
-- Moving the parent Trace slider updates the normal ability and all of its variants together.
+> [!important]
+> - Do **not** create separate top-level keys such as `skill_enhanced` or `talent_joint`. They will not be displayed.
+> - Variants inherit the parent Trace levels, so omit `min_level`, `max_level`, and `default_level` from the variant.
+> - A variant can have its own `type`, `name`, `tag`, `energy_gain`, `energy_cost`, `break`, description, and scaling.
+> - Each scaling array should contain one value for every level supported by the parent Trace.
+> - Moving the parent Trace slider updates the normal ability and all of its variants together.
 
 For example:
 
