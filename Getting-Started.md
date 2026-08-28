@@ -6,7 +6,8 @@ If you are unfamiliar with GIT and Github please use the following sources as re
 
 ***
 ## Setting up
-See [local setup and testing](https://github.com/coffinn/star-rail-builds/wiki/Local-Setup-and-Testing)
+See [local setup and testing](https://github.com/coffinn/star-rail-builds/wiki/Local-Setup-and-Testing) to set up your work enviorment.
+
 ## Naming rules
 * **Use stable kebab-case IDs**. Examples: "silver-wolf", "incessant-rain", "eagle-of-twilight-line".
 * **IDs must match exactly across files**. The build recommendation ID must match the shared data key and translation key.
