@@ -19,36 +19,20 @@ src/i18n/ru/character-kits/silver-wolf.json
 ```
 
 ## Golden Rule
-
-### ✅ Translate these
-
-* Ability names
-* Ability descriptions
-* Ability tags
-* Variant names
-* Variant selector labels
-* Memosprite names/text
-* Elation ability text
-* Global Passive names/tags/descriptions
-* Major Trace names/descriptions
-* Stat Bonus names
-* Eidolon names/descriptions
-
-### ❌ Do NOT change these
-
-* Ability IDs
-* Object keys
-* Variant order
-* Eidolon numbers
-* Major Trace numbers
-* Scaling placeholder names
-* Scaling arrays
-* Damage values
-* Energy values
-* Break values
-* Trace level ranges
-* Character IDs
-
+| ✅ **Translate these** | ❌ **Do NOT change these**
+|:-|-:|
+| Ability names | Ability IDs
+| Ability descriptions | Object keys
+| Ability tags | Variant order
+| Variant names| Eidolon numbers
+| Variant selector labels | Major Trace numbers
+| Memosprite names/text | Scaling placeholder names
+| Elation ability text | Scaling arrays
+| Global Passive names/tags/descriptions | Damage values
+| Major Trace names/descriptions | Energy values
+| Stat Bonus names | Break values
+| Eidolon names/descriptions | Trace level ranges
+| | Character IDs
 ---
 
 ## Placeholders
