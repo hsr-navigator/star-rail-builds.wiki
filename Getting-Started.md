@@ -33,6 +33,7 @@ src/
 |   |   |   |-- ...
 |   |-- relics/
 |   |   |-- relic_sets.json         # Relic shared data
+|   |-- translation-aliases.json    # Alias data
 |-- content/
 |   |-- <element>/
 |   |   |-- 4/
