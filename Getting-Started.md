@@ -15,25 +15,26 @@ If you are unfamiliar with GIT and Github please use the following sources as re
 ## File Map
 For character, relics, and light cones...
 ```txt
-src/data/
-|-- characters/
-|   |-- <character>.json   # Character data here
-|-- light-cones/
-|   |-- <path>/
-|   |   |-- <path>.json   # Light cone data here
-|-- relics/
-|   |-- relic_sets.json   # relic data here
-```
-For builds...
-```txt
-src/content/
-|-- <element>/
-|   |-- 4/
-|   |   |-- <character>/
-|   |   |   |-- <build-name>
-|   |   |   |   |-- ...   # Build json files here
-|   |-- 5/
-|   |   |-- <character>/
-|   |   |   |-- <build-name>
-|   |   |   |   |-- ...   # Build json files here
+src/
+|-- data/
+|   |-- characters/
+|   |   |-- <character>.json        # Character data
+|   |   |-- ...
+|   |-- light-cones/
+|   |   |-- <path>/
+|   |   |   |-- <path>.json         # Light cone shared data
+|   |   |   |-- ...
+|   |-- relics/
+|   |   |-- relic_sets.json         # Relic shared data
+|-- content/
+|   |-- <element>/
+|   |   |-- 4/
+|   |   |   |-- <character>/
+|   |   |   |   |-- metadata.json   # Character meta data
+|   |   |   |   |-- <build-name>
+|   |   |   |   |   |-- ...         # Build json files here
+|   |   |-- 5/
+|   |   |   |-- <character>/
+|   |   |   |   |-- <build-name>
+|   |   |   |   |   |-- ...         # Build json files here
 ```
