@@ -8,7 +8,7 @@ This guide covers installing Node.js, checking that npm is available, installing
 4. [Validate Content](#validate-content)
 5. [Test the Production Build](#test-the-production-build)
 6. [Run the Development Server](run-the-development-server)
-* [Quick Reference](quick-reference)
+* [Quick Reference](#quick-reference)
 ***
 
 
