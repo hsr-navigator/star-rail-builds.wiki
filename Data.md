@@ -8,7 +8,7 @@ and artifact set effects.
 
 > [!note]
 > The site combines this data with [`src/i18n`](https://github.com/coffinn/star-rail-builds/wiki/i18n) dictionaries and the build JSONs in
-[`src/content`](https://github.com/coffinn/star-rail-builds/wiki/Content-JSON-Architecture) to display localized names, popovers, and build sections. Matching static item images live separately under [`src/assets`](https://github.com/coffinn/star-rail-builds/wiki/Assets)
+[`src/content`](https://github.com/coffinn/star-rail-builds/wiki/Content) to display localized names, popovers, and build sections. Matching static item images live separately under [`src/assets`](https://github.com/coffinn/star-rail-builds/wiki/Assets)
 ## Folder Layout
 
 ```txt
