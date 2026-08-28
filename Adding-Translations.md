@@ -1,11 +1,5 @@
 # Adding Translations
 
-| Table of Contents|
-|-|
-| [Translating an Existing Language](#translating-an-existing-language)
-| [Enabling a Language](enabling-a-language)
-| [Adding a Completely New Language](adding-a-completely-new-language)
-
 Translations are handled through the dictionaries in:
 
 ```text
