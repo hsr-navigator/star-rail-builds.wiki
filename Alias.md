@@ -4,7 +4,23 @@ Alias defines a word that is to be replaced with associated text
 
 Aliases can be found in `src/data/translation-aliases.json`.
 
-## Example
+## Adding Alias
+Aliases fall under one of two objects, `lightcone` or `sets` and follow a `<alias>:<id>` format.
+```json
+
+{
+    "lightcone": {
+    "foo": "bar",
+    ...
+    },
+    "sets": {
+    "baz": "qux",
+    ...
+    }
+}
+```
+
+## Example Alias Usage
 for example, `src/content/quantum/5/silver-wolf/support/relic-sets.json` could include:
 ```json
 "items": [
