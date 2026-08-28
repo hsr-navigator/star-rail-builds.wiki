@@ -58,4 +58,5 @@ Memosprite abilities are separate from the character's normal `abilities` sectio
 - Each scalable Memosprite ability receives its own Trace level slider.
 - Non-scaling Memosprite abilities can use a normal `description` instead of `description_template` and `scaling`.
 
+> [!important]
 > Do not use `variants` for independently leveled Memosprite abilities. `variants` are only for alternate forms that share another ability's Trace level.
