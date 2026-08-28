@@ -24,7 +24,6 @@
     </summary>
     <ol>
         <li><a href="https://github.com/coffinn/star-rail-builds/wiki/Toughness-Break">Toughness Break</a></li>
-        <li><a href="https://github.com/coffinn/star-rail-builds/wiki/Traces">Traces</a></li>
         <li><a href="https://github.com/coffinn/star-rail-builds/wiki/Alternate---Enhanced-Abilities">Alternate/ Enhanced Abilities</a></li>
         <li><a href="https://github.com/coffinn/star-rail-builds/wiki/Remembrance-Memosprite">Memosprite</a></li>
         <li><a href="https://github.com/coffinn/star-rail-builds/wiki/Global-Passive">Global Passive</a></li>
@@ -40,6 +39,7 @@
         <li><a href="https://github.com/coffinn/star-rail-builds/wiki/Build-Notes">Build Notes</a></li>
         <li><a href="https://github.com/coffinn/star-rail-builds/wiki/Light-Cones">Light Cones</a></li>
         <li><a href="https://github.com/coffinn/star-rail-builds/wiki/Relic-Sets">Relic Sets</a></li>
+        <li><a href="https://github.com/coffinn/star-rail-builds/wiki/Traces">Traces</a></li>
         <details open>
             <summary>Stats</summary>
             <ol>
