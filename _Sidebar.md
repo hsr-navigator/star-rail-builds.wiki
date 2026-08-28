@@ -47,7 +47,7 @@
 
 <details open>
     <summary>
-        <a href="https://github.com/coffinn/star-rail-builds/wiki/Content-JSON-Architecture">Content</a>
+        <a href="https://github.com/coffinn/star-rail-builds/wiki/Content">Content</a>
     </summary>
     <ol>
         <li>
