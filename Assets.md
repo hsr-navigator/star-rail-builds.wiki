@@ -21,3 +21,15 @@
 |   |   |-- <path>/
 |   |   |   |-- <light-cone-name>.png
 ```
+## Item Images
+
+Download matching WebPs from HoYoWiki with:
+
+```sh
+npm run download:character-assets -- <character-id>
+npm run download:light-cone-assets -- <light-cone-id>
+npm run download:relic-assets -- <relic-id>
+```
+
+Both commands also accept `--all`, `--file <path>`, `--force`, and `--dry-run`.
+The downloaded files are written to the matching `src/assets/item-assets` folder.
