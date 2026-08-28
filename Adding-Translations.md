@@ -1,5 +1,11 @@
 # Adding Translations
 
+| Table of Contents|
+|-|
+| [Translating an Existing Language](#translating-an-existing-language)
+| [Enabling a Language](enabling-a-language)
+| [Adding a Completely New Language](adding-a-completely-new-language)
+
 Translations are handled through the dictionaries in:
 
 ```text
@@ -86,7 +92,8 @@ export const languages = [
 ] as const;
 ```
 
-Only enable a language once its dictionaries are ready enough to use.
+> [!important]
+> Only enable a language once its dictionaries are ready enough to use.
 
 ## Adding a Completely New Language
 
