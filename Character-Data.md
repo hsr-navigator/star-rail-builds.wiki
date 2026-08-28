@@ -29,10 +29,10 @@ A character entry includes:
 And can include:
 |Field|Description|
 |-|-|
-| `variants`| alternate variants of character's traces, such as Himeko Nova's Assist Skill "Trailblaze, By Your Side" or Phainon's Enhanced Skill "Foundation: Stardeath Verdict".
-| `global_passives`| character's global passive.
-| `memosprite`| character's Memosprite-specific abilities that are independently leveled.
-| `elation`| character's Elation specific abilities that are independently leveled.
+| [`variants`](https://github.com/coffinn/star-rail-builds/wiki/Alternate--Enhanced-Abilities)| alternate variants of character's traces, such as Himeko Nova's Assist Skill "Trailblaze, By Your Side" or Phainon's Enhanced Skill "Foundation: Stardeath Verdict".
+| [`global_passives`](https://github.com/coffinn/star-rail-builds/wiki/Global-Passive)| character's global passive.
+| [`memosprite`](https://github.com/coffinn/star-rail-builds/wiki/Remembrance-Memosprite)| character's Memosprite-specific abilities that are independently leveled.
+| [`elation`](https://github.com/coffinn/star-rail-builds/wiki/Elation-Abilities)| character's Elation specific abilities that are independently leveled.
 
 ## Example
 ```json
