@@ -201,7 +201,7 @@ labels referenced by inline translation tokens.
 ## Inline Translation Tokens
 
 For the full token rules and examples, read
-[Inline Translation Tokens](../src/i18n/README.md#inline-translation-tokens).
+[Inline Translation Tokens](https://github.com/coffinn/star-rail-builds/wiki/i18n#inline-translation-tokens).
 
 Editorial text can reference i18n IDs:
 
