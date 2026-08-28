@@ -25,7 +25,11 @@
     <ol>
         <li>
             <details open>
-                <summary>Character Data</summary>
+                <summary>
+                    <a href="https://github.com/coffinn/star-rail-builds/wiki/Character-Data">
+                        Character Data
+                    </a>
+                </summary>
                 <ol>
                     <li><a href="https://github.com/coffinn/star-rail-builds/wiki/Toughness-Break">Toughness Break</a></li>
                     <li><a href="https://github.com/coffinn/star-rail-builds/wiki/Alternate---Enhanced-Abilities">Alternate/ Enhanced Abilities</a></li>
