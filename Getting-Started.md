@@ -13,8 +13,9 @@ If you are unfamiliar with GIT and Github please use the following sources as re
 * **Path and element are separate concepts**. The character folder determines element; metadata.json and character data specify Path.
 
 > [!warning]
-> Important legacy warning
-For new Light Cone build files, the top-level key is "light_cones". Do not copy the legacy "weapons" key from older examples. The validator expects "light_cones".
+> **Important legacy warning**
+> 
+> For new Light Cone build files, the top-level key is "light_cones". Do not copy the legacy "weapons" key from older examples. The validator expects "light_cones".
 
 ## File Map
 ```txt
