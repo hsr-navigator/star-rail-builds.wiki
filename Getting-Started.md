@@ -23,6 +23,8 @@ See [local setup and testing](https://github.com/coffinn/star-rail-builds/wiki/L
 ## File Map
 ```txt
 src/
+|-- assets/
+|   |-- ...                         # Site assets
 |-- data/
 |   |-- characters/
 |   |   |-- <character>.json        # Character data
