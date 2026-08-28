@@ -2,14 +2,16 @@
 
 This guide covers installing Node.js, checking that npm is available, installing project dependencies, and running the main local test commands.
 
-1. [Install Node.js](#install-Node-js)
-2. [Check Node.js and npm](#Check-node-js-and-npm)
-3. [Install Project Dependencies](#install-project-dependencies)
-4. [Validate Content](#validate-content)
-5. [Test the Production Build](#test-the-production-build)
-6. [Run the Development Server](run-the-development-server)
-7. [Recommended Check Before Submitting](recommended-check-before-submitting)
-* [Quick Reference](#quick-reference)
+| Table Of Contents |
+|:-|
+| 1. [Install Node.js](#install-Node-js)
+| 2. [Check Node.js and npm](#Check-node-js-and-npm)
+| 3. [Install Project Dependencies](#install-project-dependencies)
+| 4. [Validate Content](#validate-content)
+| 5. [Test the Production Build](#test-the-production-build)
+| 6. [Run the Development Server](run-the-development-server)
+| 7. [Recommended Check Before Submitting](recommended-check-before-submitting)
+| * [Quick Reference](#quick-reference)
 ***
 
 
