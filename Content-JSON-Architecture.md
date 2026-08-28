@@ -9,10 +9,6 @@ These files are for contributor to read and understand how the JSONs must be wri
 weapon data and artifact set effects. **Do not put build rankings or build notes**
 **there.**
 
-| Table of Contents|
-|-|
-| [Folder Layout](#folder-layout) 
-
 ## Folder Layout
 
 Character content is organized by element, rarity, character slug, then build
