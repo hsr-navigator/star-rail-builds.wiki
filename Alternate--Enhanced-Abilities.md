@@ -139,8 +139,9 @@ This is useful for characters with multiple enhanced skills or alternate forms.
   }
 ]
 ```
+## Use case
 
-## Where Variants Can Be Used
+### Where Variants Can Be Used
 
 Variants can be added under any supported parent ability:
 
@@ -170,7 +171,22 @@ Common `type` labels include:
 - `Alternate Skill`
 - `Transformation Skill`
 
-## Example: Enhanced Skill
+
+### When Not to Use `variants`
+
+Use `variants` when the alternate ability is another form of an existing Trace and should use the same Trace level slider.
+
+Do **not** use `variants` if the ability:
+
+- has its own independent Trace level,
+- has its own separate leveling range,
+- should have its own independent slider,
+- or is not logically tied to an existing parent ability.
+
+In those cases, it should remain a separate top-level ability and the frontend may need to be updated to support it.
+
+## Examples
+### Example: Enhanced Skill
 
 ```json
 "skill": {
@@ -229,7 +245,7 @@ Common `type` labels include:
 }
 ```
 
-## Example: Joint Talent
+### Example: Joint Talent
 
 A Joint Attack tied to a character's Talent should be placed inside the Talent's `variants` array:
 
@@ -289,16 +305,3 @@ A Joint Attack tied to a character's Talent should be placed inside the Talent's
   ]
 }
 ```
-
-## When Not to Use `variants`
-
-Use `variants` when the alternate ability is another form of an existing Trace and should use the same Trace level slider.
-
-Do **not** use `variants` if the ability:
-
-- has its own independent Trace level,
-- has its own separate leveling range,
-- should have its own independent slider,
-- or is not logically tied to an existing parent ability.
-
-In those cases, it should remain a separate top-level ability and the frontend may need to be updated to support it.
