@@ -32,9 +32,15 @@ src/
 |   |   |   |-- <character>/
 |   |   |   |   |-- metadata.json   # Character meta data
 |   |   |   |   |-- <build-name>
-|   |   |   |   |   |-- ...         # Build json files here
+|   |   |   |   |   |-- ...         # Build json files
 |   |   |-- 5/
 |   |   |   |-- <character>/
 |   |   |   |   |-- <build-name>
-|   |   |   |   |   |-- ...         # Build json files here
+|   |   |   |   |   |-- ...         # Build json files
+|-- i18n/
+|   |-- <lang>/
+|   |   |-- characters.json         # Character display name
+|   |   |-- relic-sets.json         # Relic display name
+|   |   |-- light-cones.json        # Light Cone display name
+|   |   |-- ...
 ```
