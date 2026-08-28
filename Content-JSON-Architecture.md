@@ -5,7 +5,7 @@ These files are for contributor to read and understand how the JSONs must be wri
 
 > [!important]
 > Data and i18n Files
-> Shared gameplay data lives in [`src/data`](../src/data). Use it for reusable
+> Shared gameplay data lives in `../src/data`. Use it for reusable
 weapon data and artifact set effects. **Do not put build rankings or build notes**
 **there.**
 
