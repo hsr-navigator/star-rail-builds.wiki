@@ -2,7 +2,9 @@
 
 This guide covers installing Node.js, checking that npm is available, installing project dependencies, and running the main local test commands.
 
-[Install Node.js](#1.-Install-Node.js)
+1. [Install Node.js](#install-Node.js)
+2. [Check Node.js and npm](#Check-node.js-and-npm)
+3. [Install Node.js](#3.-install-project-dependencies)
 
 ## 1. Install Node.js
 
