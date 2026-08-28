@@ -39,7 +39,7 @@
             </ol>
             </details>
         </li>
-        <li>light cones</li>
+        <li><a href="https://github.com/coffinn/star-rail-builds/wiki/Light-Cone-Data">Light Cone Data</a></li>
         <li>relics</li>
     </ol>
 </details>
