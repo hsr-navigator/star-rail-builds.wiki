@@ -1,4 +1,4 @@
-# Local Setup and Testing
+## Local Setup and Testing
 
 This guide covers installing Node.js, checking that npm is available, installing project dependencies, and running the main local test commands.
 
@@ -6,7 +6,7 @@ This guide covers installing Node.js, checking that npm is available, installing
 2. [Check Node.js and npm](##Check-node.js-and-npm)
 3. [Install Node.js](##3.-install-project-dependencies)
 
-## Install Node.js
+## Install Node js
 
 Download and install the current **LTS** version of Node.js from the official Node.js website:
 
@@ -17,6 +17,7 @@ After installation, close and reopen your terminal or VS Code so the new command
 
 > [!note]
 > Node.js includes **npm**, so you normally do not need to install npm separately.
+
 ## Check Node.js and npm
 
 Open a terminal and run:
