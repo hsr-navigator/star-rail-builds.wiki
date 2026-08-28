@@ -63,4 +63,5 @@ Example:
 }
 ```
 
+> [!note] 
 > Use `variants` instead only when an alternate ability shares the Trace level of a normal parent ability.
