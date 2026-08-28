@@ -61,14 +61,14 @@ Artifact sets work the same way:
 Gameplay data can contain localized effect text directly, such as weapon
 passives or artifact set effects.
 
-Names do not live here. Names live in `src/i18n/<lang>/*.json`.
+Names do not live here. Names live in [`src/i18n/<lang>/*.json`](https://github.com/coffinn/star-rail-builds/wiki/i18n).
 
-When adding localized effect text:
-
-- Always add `en` first.
-- Other languages are optional.
-- The site falls back to English when the selected language is missing.
-- Keep IDs stable and do not translate them.
+> [!note] 
+> When adding localized effect text:
+> - Always add `en` first.
+> - Other languages are optional.
+> - The site falls back to English when the selected language is missing.
+> - Keep IDs stable and do not translate them.
 
 ## When To Edit This Folder
 
@@ -82,7 +82,7 @@ Edit this folder when you need to add or fix reusable gameplay data, such as:
 
 Use the item image commands above when that ID also needs a local image.
 
-> [!note]
+> [!important]
 > Do not edit this folder for build rankings, character notes, or translation-only
 name changes. Use these folders instead:
 > 
