@@ -8,6 +8,7 @@ This guide covers installing Node.js, checking that npm is available, installing
 4. [Validate Content](#validate-content)
 5. [Test the Production Build](#test-the-production-build)
 6. [Run the Development Server](run-the-development-server)
+7. [Recommended Check Before Submitting](recommended-check-before-submitting)
 * [Quick Reference](#quick-reference)
 ***
 
@@ -15,11 +16,8 @@ This guide covers installing Node.js, checking that npm is available, installing
 
 1. ## Install Node js
 
-Download and install the current **LTS** version of Node.js from the official Node.js website:
+Download and install the current **LTS** version of Node.js from the official Node.js [website](https://nodejs.org/en/download).
 
-```text
-https://nodejs.org/
-```
 After installation, close and reopen your terminal or VS Code so the new commands are available.
 
 > [!note]
@@ -41,14 +39,8 @@ npm --version
 
 If both commands print version numbers, Node.js and npm are installed correctly.
 
-Example:
-
-```text
-v24.x.x
-11.x.x
-```
-
-If either command says it is not recognized or not found, restart your terminal first. If it still fails, reinstall Node.js and make sure it is added to your system PATH.
+> [!tip]
+> If either command says it is not recognized or not found, restart your terminal first. If it still fails, reinstall Node.js and make sure it is added to your system PATH.
 
 3. ## Install Project Dependencies
 
@@ -105,31 +97,18 @@ A successful build should complete without errors.
 
 6. ## Run the Development Server
 
-Run:
+To starts the local development version of the site, run: 
 
 ```bash
 npm run dev
 ```
 
-This starts the local development version of the site.
+The terminal will print a local address, usually similar to `http://localhost:4321/`. Open that address in your browser to preview your changes.
 
-The terminal will print a local address, usually similar to:
+> [!tip]
+> Keep the terminal running while using the development site. To stop the development server, press `Ctrl + C`
 
-```text
-http://localhost:4321/
-```
-
-Open that address in your browser to preview your changes.
-
-Keep the terminal running while using the development site.
-
-To stop the development server, press:
-
-```text
-Ctrl+C
-```
-
-## Recommended Check Before Submitting
+7. ## Recommended Check Before Submitting
 
 Before submitting or pushing content changes, run:
 
