@@ -1,4 +1,4 @@
-# Star Rail Builds Wiki
+# Star Rail Builds Wiki <img src="https://github.com/coffinn/star-rail-builds/blob/main/public/favicon.webp" width="60"></img>
 
 Welcome to the Star Rail Builds Wiki!
 
