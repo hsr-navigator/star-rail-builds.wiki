@@ -2,11 +2,18 @@
 
 This guide covers installing Node.js, checking that npm is available, installing project dependencies, and running the main local test commands.
 
-1. [Install Node.js](##install-Node-js)
-2. [Check Node.js and npm](##Check-node.js-and-npm)
-3. [Install Node.js](##3.-install-project-dependencies)
-5. [test](test)
-## Install Node js
+1. [Install Node.js](#install-Node-js)
+2. [Check Node.js and npm](#Check-node-js-and-npm)
+3. [Install Project Dependencies](#install-project-dependencies)
+4. [Validate Content](#validate-content)
+5. [Test the Production Build](#test-the-production-build)
+6. [Run the Development Server](run-the-development-server)
+* [Quick Reference](quick-reference)
+***
+
+
+
+1. ## Install Node js
 
 Download and install the current **LTS** version of Node.js from the official Node.js website:
 
@@ -18,7 +25,7 @@ After installation, close and reopen your terminal or VS Code so the new command
 > [!note]
 > Node.js includes **npm**, so you normally do not need to install npm separately.
 
-## Check Node.js and npm
+2. ## Check Node js and npm
 
 Open a terminal and run:
 
@@ -43,7 +50,7 @@ v24.x.x
 
 If either command says it is not recognized or not found, restart your terminal first. If it still fails, reinstall Node.js and make sure it is added to your system PATH.
 
-## Install Project Dependencies
+3. ## Install Project Dependencies
 
 Open the project folder in VS Code, then open a terminal in the repository root.
 
@@ -69,7 +76,7 @@ npm ci
 
 `npm ci` is especially useful when checking that the repository builds correctly from a clean state.
 
-## 4. Validate Content
+4. ## Validate Content
 
 Run:
 
@@ -84,7 +91,7 @@ If validation succeeds, the command should finish without an error.
 > [!important]
 > Fix any reported validation errors before submitting your changes.
 
-## 5. Test the Production Build
+5. ## Test the Production Build
 
 Run:
 
@@ -96,7 +103,7 @@ This performs the full production build. Use this before submitting changes to m
 
 A successful build should complete without errors.
 
-## 6. Run the Development Server
+6. ## Run the Development Server
 
 Run:
 
@@ -151,5 +158,5 @@ npm run validate
 npm run build
 npm run dev
 ```
-# test
+
 [top](#local-setup-and-testing)
