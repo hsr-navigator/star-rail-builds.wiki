@@ -40,6 +40,7 @@
         <li><a href="https://github.com/coffinn/star-rail-builds/wiki/Light-Cones">Light Cones</a></li>
         <li><a href="https://github.com/coffinn/star-rail-builds/wiki/Relic-Sets">Relic Sets</a></li>
         <li><a href="https://github.com/coffinn/star-rail-builds/wiki/Traces">Traces</a></li>
+        <li>
         <details open>
             <summary>Stats</summary>
             <ol>
@@ -47,6 +48,7 @@
                 <li><a href="https://github.com/coffinn/star-rail-builds/wiki/Relic-Mainstats"</a>Relic Mainstats</li>
             </ol>
         </details>
+        </li>
     </ol>
 </details>
 
