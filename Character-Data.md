@@ -14,334 +14,353 @@ src/data/characters/<character-name>.json
 
 A character entry can include:
 
-- `name`: character's name.
-- `rarity`: character's rarity.
-- `element`: character's type.
-- `path`: character's path.
-- `level_80_stats`: character's hp, atk, def, and spd stats at level 80.
-- `abilities`: character's abilities (Basic ATK, Skill, Ultimate, Talent, etc.).
-- `variants`: alternate variants of character's traces, such as Himeko Nova's Assist Skill "Trailblaze, By Your Side" or Phainon's Enhanced Skill "Foundation: Stardeath Verdict".
-- `major_traces`: character's major trace names and descriptions.
-- `stat_bonuses`: what stats character's gain from their minor traces.
-- `eidolons`: character's eidolon names and descriptions.
-- `global_passives`: character's global passive.
-- `memosprite`: character's Memosprite-specific abilities that are independently leveled.
-- `elation`: character's Elation specific abilities that are independently leveled.
+| Field| Description|
+|-|-|
+| `name`| character's name.
+| `rarity`| character's rarity.
+| `element`| character's type.
+| `path`| character's path.
+| `level_80_stats`| character's hp, atk, def, and spd stats at level 80.
+| `abilities`| character's abilities (Basic ATK, Skill, Ultimate, Talent, etc.).
+| `variants`| alternate variants of character's traces, such as Himeko Nova's Assist Skill "Trailblaze, By Your Side" or Phainon's Enhanced Skill "Foundation: Stardeath Verdict".
+| `major_traces`| character's major trace names and descriptions.
+| `stat_bonuses`| what stats character's gain from their minor traces.
+| `eidolons`| character's eidolon names and descriptions.
+| `global_passives`| character's global passive.
+| `memosprite`| character's Memosprite-specific abilities that are independently leveled.
+| `elation`| character's Elation specific abilities that are independently leveled.
 
-## Basic json structure
+## Example
 ```json
 {
-  "id": <character-name-id>,
-  "name": <character-name>,
-  "rarity": <rarity>,
-  "element": <element>,
-  "path": <path>,
-  "version_released": <version-release>,
-  "max_energy": <max-energy>,
-
+  "id": "aglaea",
+  "name": "Aglaea",
+  "rarity": 5,
+  "element": "lightning",
+  "path": "remembrance",
+  "version_released": "3.0",
+  "max_energy": 350,
   "level_80_stats": {
-    "<base-stat>": <int>, 
-    ...
+    "hp": 1241,
+    "atk": 698,
+    "def": 485,
+    "spd": 102
   },
-
   "abilities": {
-    "<ability-type>": {
-      "type": <ability type string>,
-      "name": <ability-name>,
-      "tag": <ability tag>,
-      "energy_gain": <int>,
-      "break": <int>,
-
-      "min_level": <int>,
-      "max_level": <int>,
-      "default_level": <int>,
-
-      "description_template": "foobar {{scaling-name}} foobar",
-
+    "basic": {
+      "type": "Basic ATK",
+      "name": "Thorned Nectar",
+      "tag": "Single Target",
+      "energy_gain": 20,
+      "break": 10,
+      "min_level": 1,
+      "max_level": 7,
+      "default_level": 6,
+      "description_template": "Deals Lightning DMG equal to {{scaling1}}% of Aglaea's ATK to one designated enemy.",
       "scaling": {
-        "scaling-name": []
+        "scaling1": [
+          50,
+          60,
+          70,
+          80,
+          90,
+          100,
+          110
+        ]
+      },
+      "variants": [
+        {
+          "type": "Basic ATK (Enhanced)",
+          "name": "Slash by a Thousandfold Kiss",
+          "tag": "Blast",
+          "energy_gain": 20,
+          "break_main": 20,
+          "break_adjacent": 10,
+          "min_level": 1,
+          "max_level": 7,
+          "default_level": 6,
+          "description_template": "Aglaea and Garmentmaker launch a Joint ATK on the target, respectively dealing Lightning DMG equal to {{scaling1}}% of Aglaea's ATK and {{scaling1}}% of Garmentmaker's ATK to the target. Also, respectively deals Lightning DMG equal to {{scaling2}}% of Aglaea's ATK and {{scaling2}}% of Garmentmaker's ATK to adjacent targets. \"Slash by a Thousandfold Kiss\" cannot recover Skill Points.",
+          "scaling": {
+            "scaling1": [
+              100,
+              120,
+              140,
+              160,
+              180,
+              200,
+              220
+            ],
+            "scaling2": [
+              45,
+              54,
+              63,
+              72,
+              81,
+              90,
+              99
+            ]
+          }
+        }
+      ]
+    },
+    "skill": {
+      "type": "Skill",
+      "name": "Rise, Exalted Renown",
+      "tag": "Summon",
+      "energy_gain": 20,
+      "min_level": 1,
+      "max_level": 12,
+      "default_level": 10,
+      "description_template": "Restores HP to Garmentmaker by {{scaling1}}% of its Max HP. If Garmentmaker is absent, then summons the memosprite Garmentmaker and makes this unit immediately take action.",
+      "scaling": {
+        "scaling1": [
+          25,
+          27.5,
+          30,
+          32.5,
+          35,
+          37.5,
+          40.63,
+          43.75,
+          46.88,
+          50,
+          52.5,
+          55,
+          57.5,
+          60,
+          62.5
+        ]
+      }
+    },
+    "talent": {
+      "type": "Talent",
+      "name": "Rosy-Fingered",
+      "tag": "Enhance",
+      "min_level": 1,
+      "max_level": 12,
+      "default_level": 10,
+      "description_template": "The memosprite Garmentmaker has an initial SPD equal to 35% of Aglaea's SPD and a Max HP equal to {{scaling2}}% of Aglaea's Max HP plus {{scaling3}}. While Garmentmaker is on the field, Aglaea's attacks inflict the target with the \"Seam Stitch\" state. After attacking enemies in the \"Seam Stitch\" state, further deals Lightning Additional DMG equal to {{scaling1}}% of Aglaea's ATK. \"Seam Stitch\" only takes effect on the most recently inflicted target.",
+      "scaling": {
+        "scaling1": [
+          12,
+          13.8,
+          15.6,
+          17.4,
+          19.2,
+          21,
+          23.25,
+          25.5,
+          27.75,
+          30,
+          31.8,
+          33.6
+        ],
+        "scaling2": [
+          44,
+          46.75,
+          49.5,
+          52.25,
+          55,
+          57.2,
+          59.4,
+          61.6,
+          63.8,
+          66,
+          68.2,
+          70.4
+        ],
+        "scaling3": [
+          180,
+          247.5,
+          315,
+          382.5,
+          450,
+          504,
+          558,
+          612,
+          666,
+          720,
+          774,
+          828
+        ]
+      }
+    },
+    "technique": {
+      "type": "Technique",
+      "name": "Meteoric Sunder",
+      "break": 20,
+      "description": "Summons the memosprite Garmentmaker and launches a forward joint attack. After entering battle, regenerates 30 Energy and deals Lightning DMG equal to 100% of Aglaea's ATK to all enemy targets. Then, randomly inflicts the \"Seam Stitch\" state on a random enemy target."
+    },
+    "ultimate": {
+      "type": "Ultimate",
+      "name": "Dance, Destined Weaveress",
+      "tag": "Enhance",
+      "energy_gain": 5,
+      "energy_cost": 350,
+      "min_level": 1,
+      "max_level": 12,
+      "default_level": 10,
+      "description_template": "Summons the memosprite Garmentmaker. If Garmentmaker is already on the field, then restores its HP to max. Aglaea enters the \"Supreme Stance\" state and immediately takes action. While in \"Supreme Stance,\" Aglaea gains the SPD Boost stacks from Garmentmaker's Memosprite Talent, with each stack increasing this unit's SPD by {{scaling1}}%. Enhances Basic ATK to \"Slash by a Thousandfold Kiss,\" and cannot use Skill. Garmentmaker is immune to Crowd Control debuffs|Crowd Control debuff. A countdown appears on the Action Order, with its own SPD set at 100. While the countdown exists, using Ultimate again will reset the countdown. When the countdown's turn starts, Garmentmaker self-destructs. When Garmentmaker disappears, Aglaea dispels the \"Supreme Stance\" state.",
+      "scaling": {
+        "scaling1": [
+          10,
+          10.5,
+          11,
+          11.5,
+          12,
+          12.5,
+          13.125,
+          13.75,
+          14.375,
+          15,
+          15.5,
+          16
+        ]
       }
     }
-    ...
   },
-
-  "major_traces": {
-    "<major-trace-num>": {
-      "name": <Major Trace Name>,
-      "description": ""
-    },
-    ...
-  },
-
-  "stat_bonuses": [
-    {
-      "stat": <stat-name>,
-      "value": ""
-    }
-    ...
-  ],
-
-  "eidolons": [
-    {
-      "level": <int>,
-      "name": <eidolon name>,
-      "description": ""
-    },
-    ...
-  ]
-}
-
-```
-<details>
-    <summary> Example </summary>
-    <pre><code>{
-    "id": "blade",
-    "name": "Blade",
-    "rarity": "5",
-    "element": "wind",
-    "path": "destruction",
-    "version_released": "1.2",
-    "max_energy": 130,
-    "level_80_stats": {
-        "hp": 1358,
-        "atk": 543,
-        "def": 485,
-        "spd": 97
-    },
-    "abilities": {
-        "basic": {
-            "type": "Basic ATK",
-            "name": "Shard Sword",
-            "tag": "Single Target",
-            "energy_gain": 20,
-            "break": 10,
+  "memosprite": {
+    "name": "Garmentmaker",
+    "initial_spd": "35% of Aglaea's SPD",
+    "hp_source": "66% of Aglaea's Max HP plus 720",
+    "skills": {
+      "thorned": {
+        "type": "Memosprite Skill",
+        "name": "Thorned Snare",
+        "tag": "Blast",
+        "energy_gain": 10,
+        "break_main": 10,
+        "break_adjacent": 5,
+        "min_level": 1,
+        "max_level": 7,
+        "default_level": 6,
+        "description_template": "Deals Lightning DMG equal to {{scaling1}}% of ATK to one enemy and Lightning DMG equal to {{scaling2}}% of ATK to adjacent targets.",
+        "scaling": {
+          "scaling1": [
+            55,
+            66,
+            77,
+            88,
+            99,
+            110,
+            121,
+            132,
+            143
+          ],
+          "scaling2": [
+            33,
+            39.6,
+            46.2,
+            52.8,
+            59.4,
+            66,
+            72.6,
+            79.2,
+            85.8
+          ]
+        }
+      },
+      "talent": {
+        "type": "Memosprite Talent",
+        "name": "A Body Brewed by Tears",
+        "tag": "Enhance",
+        "min_level": 1,
+        "max_level": 7,
+        "default_level": 6,
+        "description_template": "After attacking an enemy afflicted with \"Seam Stitch,\" increases this unit's SPD by {{scaling1}}, stacking up to 6 time(s). When Garmentmaker takes action, automatically uses \"Thorned Snare,\" prioritizing enemies under the \"Seam Stitch\" state.",
+        "scaling": {
+          "scaling1": [
+            44,
+            46.2,
+            48.4,
+            50.6,
+            52.8,
+            55,
+            57.2
+          ]
+        },
+        "variants": [
+          {
+            "type": "Memosprite Talent",
+            "name": "The Speeding Summer",
+            "tag": "Enhance",
             "min_level": 1,
             "max_level": 7,
             "default_level": 6,
-            "description_template": "Deals Wind DMG equal to {{scaling1}}% of Blade's Max HP to one designated enemy.",
-            "scaling": {
-                "scaling1": [
-                    25,
-                    30,
-                    35,
-                    40,
-                    45,
-                    50,
-                    55
-                ]
-            },
-            "variants": [
-                {
-                    "type": "Basic ATK (Enhanced)",
-                    "name": "Forest of Swords",
-                    "tag": "Blast",
-                    "energy_gain": 30,
-                    "break_main": 20,
-                    "break_adjacent": 10,
-                    "min_level": 1,
-                    "max_level": 7,
-                    "default_level": 6,
-                    "description_template": "Consumes HP equal to 10% of Blade's Max HP and deals Wind DMG equal to {{scaling1}}% of his Max HP to one designated enemy. In addition, deals Wind DMG equal to {{scaling2}}% of Blade's Max HP to adjacent targets. If Blade's current HP is insufficient, his HP will be reduced to 1 when using \"Forest of Swords.\" \"Forest of Swords\" cannot regenerate Skill Points.",
-                    "scaling": {
-                        "scaling1": [
-                            65,
-                            78,
-                            91,
-                            104,
-                            117,
-                            130,
-                            143
-                        ],
-                        "scaling2": [
-                            26,
-                            31.2,
-                            36.4,
-                            41.6,
-                            46.8,
-                            52,
-                            57.2
-                        ]
-                    }
-                }
-            ]
-        },
-        "skill": {
-            "type": "Skill",
-            "name": "Hellscape",
+            "description": "When Garmentmaker is summoned, this unit's action advances|Action Advanced by 100%."
+          },
+          {
+            "type": "Memosprite Talent",
+            "name": "Bloom of Drying Grass",
             "tag": "Enhance",
-            "energy_gain": 0,
             "min_level": 1,
-            "max_level": 12,
-            "default_level": 10,
-            "description_template": "Consumes HP equal to 30% of Blade's Max HP to enter the \"Hellscape\" state. While under the \"Hellscape\" state, his Skill cannot be used, his DMG dealt increases by {{scaling1}}%, the chance of receiving attacks from enemy targets greatly increases, and his Basic ATK \"Shard Sword\" is enhanced to \"Forest of Swords\" for 3 turn(s). If Blade's current HP is insufficient, his HP will be reduced to 1 when he uses his Skill. This Skill does not regenerate Energy. Using this Skill does not end the current turn.",
-            "scaling": {
-                "scaling1": [
-                    12,
-                    14.8,
-                    17.6,
-                    20.4,
-                    23.2,
-                    26,
-                    29.5,
-                    33,
-                    36.5,
-                    40,
-                    42.8,
-                    45.6
-                ]
-            }
-        },
-        "ultimate": {
-            "type": "Ultimate",
-            "name": "Death Sentence",
-            "tag": "Blast",
-            "energy_gain": 5,
-            "break": 20,
-            "energy_cost": 130,
-            "min_level": 1,
-            "max_level": 12,
-            "default_level": 10,
-            "description_template": "Sets Blade's current HP to 50% of his Max HP and deals Wind DMG to one designated enemy equal to the sum of {{scaling1}}% of his Max HP and {{scaling2}}% of the tally of Blade's HP loss in the current battle. At the same time, deals Wind DMG to adjacent targets equal to the sum of {{scaling3}}% of his Max HP and {{scaling3}}% of the tally of his HP loss in the current battle. The tally of Blade's HP loss in the current battle is capped at 90% of his Max HP. This value will be reset and re-accumulated after his Ultimate has been used.",
-            "scaling": {
-                "scaling1": [
-                    90,
-                    96,
-                    102,
-                    108,
-                    114,
-                    120,
-                    127.5,
-                    135,
-                    142.5,
-                    150,
-                    156,
-                    162
-                ],
-                "scaling2": [
-                    72,
-                    76.8,
-                    81.6,
-                    86.4,
-                    91.2,
-                    96,
-                    102,
-                    108,
-                    114,
-                    120,
-                    124.8,
-                    129.6
-                ],
-                "scaling3": [
-                    36,
-                    38.4,
-                    40.8,
-                    43.2,
-                    45.6,
-                    48,
-                    51,
-                    54,
-                    57,
-                    60,
-                    62.4,
-                    64.8
-                ]
-            }
-        },
-        "talent": {
-            "type": "Talent",
-            "name": "Shuhu's Gift",
-            "tag": "AoE",
-            "energy_gain": 10,
-            "break": 10,
-            "min_level": 1,
-            "max_level": 12,
-            "default_level": 10,
-            "description_template": "When Blade sustains DMG or consumes his HP, he gains 1 stack of Charge, stacking up to 5 times. A max of 1 Charge stack can be gained every time he is attacked. When Charge stack reaches maximum, immediately launches 1 Follow-Up ATK  on all enemies, dealing Wind DMG equal to {{scaling1}}% of Blade's Max HP. At the same time, restores Blade's HP by 25% of his Max HP. After the Follow-Up ATK, all Charges are consumed.",
-            "scaling": {
-                "scaling1": [
-                    65,
-                    71.5,
-                    78,
-                    84.5,
-                    91,
-                    97.5,
-                    105.625,
-                    113.75,
-                    121.875,
-                    130,
-                    136.5,
-                    143
-                ]
-            }
-        },
-        "technique": {
-            "type": "Technique",
-            "name": "Karma Wind",
-            "tag": "",
-            "break": 20,
-            "description": "Immediately attacks the enemy. After entering combat, consumes 20% of Blade's Max HP while dealing Wind DMG equal to 40% of his Max HP to all enemies. If Blade's current HP is insufficient, his HP will be reduced to 1 when this Technique is used."
-        }
+            "max_level": 7,
+            "default_level": 6,
+            "description": "When Garmentmaker disappears, regenerates 20 Energy for Aglaea."
+          }
+        ]
+      }
+    }
+  },
+  "major_traces": {
+    "2": {
+      "name": "The Myopic's Doom",
+      "description": "While in \"Supreme Stance,\" increases Aglaea's and Garmentmaker's ATK by an amount equal to 720% of Aglaea's SPD plus 360% of Garmentmaker's SPD."
     },
-    "major_traces": {
-        "6": {
-            "name": "Cyclone of Destruction",
-            "description": "Increases DMG dealt by the Talent's Follow-Up ATK  by 20%. Additionally regenerates 15 Energy."
-        },
-        "4": {
-            "name": "Neverending Deaths",
-            "description": "HP restored from healing increases by 20%. After receiving healing, 25% of the healed amount will be converted to Ultimate's tally of HP lost."
-        },
-        "2": {
-            "name": "Vita Infinita",
-            "description": "When Blade uses Ultimate, the total accumulated HP loss will be set to 50%."
-        }
+    "4": {
+      "name": "Last Thread of Fate",
+      "description": "When Garmentmaker disappears, up to 1 stack(s) of the SPD Boost from the Memosprite Talent can be retained. When Garmentmaker is summoned again, gains the corresponding number of SPD Boost stacks."
     },
-    "stat_bonuses": [
-        {
-            "stat": "CRIT Rate",
-            "value": "+12%"
-        },
-        {
-            "stat": "HP",
-            "value": "+28%"
-        },
-        {
-            "stat": "Effect RES",
-            "value": "+10%"
-        }
-    ],
-    "eidolons": [
-        {
-            "level": 1,
-            "name": "Blade Cuts the Deepest in Hell",
-            "description": "Blade's Enhanced Basic ATK and Ultimate deals additionally increased DMG to one designated enemy, with the increased amount equal to 150% of the tally of Blade's HP loss from his Ultimate."
-        },
-        {
-            "level": 2,
-            "name": "Ten Thousand Sorrows From One Broken Dream",
-            "description": "When Blade is in the Hellscape state, his CRIT Rate increases by 15%."
-        },
-        {
-            "level": 3,
-            "name": "Hardened Blade Bleeds Coldest Shade",
-            "description": "Ultimate Lv. +2, up to a maximum of Lv. 15. Talent Lv. +2, up to a maximum of Lv. 15."
-        },
-        {
-            "level": 4,
-            "name": "Rejected by Death, Infected With Life",
-            "description": "When Blade's current HP percentage drops from above 50% to 50% or lower of his Max HP, increases his Max HP by 20%. Stacks up to 2 time(s)."
-        },
-        {
-            "level": 5,
-            "name": "Death By Ten Lords' Gaze",
-            "description": "Skill Lv. +2, up to a maximum of Lv. 15. Basic ATK Lv. +1, up to a maximum of Lv. 10."
-        },
-        {
-            "level": 6,
-            "name": "Reborn Into an Empty Husk",
-            "description": "The maximum number of Charge stacks is reduced to 4. The Follow-up ATK triggered by Talent deals additionally increased DMG equal to 50% of Blade's Max HP."
-        }
-    ]
+    "6": {
+      "name": "The Speeding Sol",
+      "description": "At the start of battle, if this unit's Energy is lower than 50%, regenerates this unit's Energy to 50%."
+    }
+  },
+  "stat_bonuses": [
+    {
+      "stat": "DEF",
+      "value": "+12.5%"
+    },
+    {
+      "stat": "CRIT Rate",
+      "value": "+12%"
+    },
+    {
+      "stat": "Lightning DMG Boost",
+      "value": "+22.4%"
+    }
+  ],
+  "eidolons": [
+    {
+      "level": 1,
+      "name": "Drift at the Whim of Venus",
+      "description": "The enemy afflicted with \"Seam Stitch\" takes 15% increased DMG. After Aglaea or Garmentmaker attacks this target, additionally regenerates 20 Energy."
+    },
+    {
+      "level": 2,
+      "name": "Sail on the Raft of Eyelids",
+      "description": "When Aglaea or Garmentmaker takes action, enables the DMG dealt by Aglaea and Garmentmaker to ignore 14% of the target's DEF. This effect stacks up to 3 time(s) and lasts until any unit, other than Aglaea or Garmentmaker, actively uses an ability."
+    },
+    {
+      "level": 3,
+      "name": "Bequeath in the Coalescence of Dew",
+      "description": "Skill Lv. +2, up to a maximum of Lv. 15. Basic ATK Lv. +1, up to a maximum of Lv. 10. Memosprite Talent Lv. +1, up to a maximum of Lv. 10."
+    },
+    {
+      "level": 4,
+      "name": "Flicker Below the Surface of Marble",
+      "description": "The SPD Boost effect from the Memosprite Talent has its max stack limit increased by 1. After Aglaea uses an attack, can also make Garmentmaker gain the SPD Boost effect from the Memosprite Talent."
+    },
+    {
+      "level": 5,
+      "name": "Weave Under the Shroud of Woe",
+      "description": "Ultimate Lv. +2, up to a maximum of Lv. 15. Talent Lv. +2, up to a maximum of Lv. 15. Memosprite Skill Lv. +1, up to a maximum of Lv. 10."
+    },
+    {
+      "level": 6,
+      "name": "Fluctuate in the Tapestry of Fates",
+      "description": "While Aglaea is in \"Supreme Stance,\" increases her and Garmentmaker's Lightning RES PEN by 20%. When Aglaea's or Garmentmaker's SPD is greater than 160/240/320, the Joint ATK DMG dealt by them increases by 10%/30%/60%."
+    }
+  ]
 }
-    </code></pre>
-</details>
+```
