@@ -1,6 +1,6 @@
 # Site
-
-## file map
+Contains files for content unrelated to character builds.
+## File map
 ```txt
 content/
 |-- site/
@@ -8,3 +8,7 @@ content/
 |   |-- credits.json
 |   |-- faq.json
 ```
+
+## Changelog
+## Credits
+## FAQ
