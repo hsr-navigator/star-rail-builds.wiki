@@ -68,7 +68,7 @@
             </ol>
         </details>
         </li>
-        <li>site</li>
+        <li><a href="https://github.com/coffinn/star-rail-builds/wiki/site">site</a></li>
     </ol>
 </details>
 
