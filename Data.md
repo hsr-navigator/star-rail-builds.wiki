@@ -6,8 +6,8 @@ Unlike `src/content`, this folder is not where character build recommendations
 are written. It is where reusable item data lives: weapon stats, weapon passives,
 and artifact set effects.
 
-The site combines this data with `src/i18n` dictionaries and the build JSONs in
-`src/content` to display localized names, popovers, and build sections.
+The site combines this data with [`src/i18n`](https://github.com/coffinn/star-rail-builds/wiki/i18n) dictionaries and the build JSONs in
+[`src/content`](https://github.com/coffinn/star-rail-builds/wiki/Content-JSON-Architecture) to display localized names, popovers, and build sections.
 
 ## Folder Layout
 
