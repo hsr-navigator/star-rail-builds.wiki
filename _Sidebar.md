@@ -5,6 +5,13 @@
     <summary>Getting Started</summary>
     <ol>
         <li><a href="https://github.com/coffinn/star-rail-builds/wiki/Local-Setup-and-Testing">Local Setup and Testing</a></li>
+    </ol>
+</details>
+<details open>
+    <summary>
+        <a href="https://github.com/coffinn/star-rail-builds/wiki/i18n">i18n</a>
+    </summary>
+    <ol>
         <li><a href="https://github.com/coffinn/star-rail-builds/wiki/Adding-Translations">Adding Translation</a></li>
         <li><a href="https://github.com/coffinn/star-rail-builds/wiki/Character-Kit-Translation-Quick-Reference">Character-Kit-Translation-Quick-Reference</a></li>
     </ol>
