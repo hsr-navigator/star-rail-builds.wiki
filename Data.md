@@ -27,12 +27,8 @@ The site combines this data with `src/i18n` dictionaries and the build JSONs in
 |   |-- relic_sets.json
 ```
 
-Matching static item images live separately under:
-
-```txt
-src/assets/item-assets/artifacts/<relic-set-id>.webp
-src/assets/item-assets/light-cones/<light-cone-path>/<light-cone-id>.webp
-```
+> [!note]
+> Matching static item images live separately under [Assets](https://github.com/coffinn/star-rail-builds/wiki/Assets)
 
 ## How It Connects To Content
 
