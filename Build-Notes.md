@@ -6,9 +6,14 @@ badge, build-level editorial notes, and optional calculation credits.
 ```txt
 src/content/<type>/<rarity>/<character>/<build>/build-notes.json
 ```
+| Table of Contents|
+|-|
+| [Expected Shape](#expected-shape)
+| [Fields](#fields)
 
 ## Expected Shape
 
+Example:
 ```json
 {
   "best": true,
@@ -165,7 +170,8 @@ Example with Markdown, inline translation tokens, and multiple languages:
 }
 ```
 
-`en` is required. Other language keys are optional. If a translation is missing,
+> [!warning]
+> `en` is required. Other language keys are optional. If a translation is missing,
 the site uses the English version.
 
 ## Where It Renders
