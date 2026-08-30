@@ -1,12 +1,6 @@
 # Adding Translations
 
-Translations are handled through the dictionaries in:
-
-```text
-src/i18n/
-```
-
-Each language has its own folder, for example:
+Translations are handled through the dictionaries in `src/i18n/`. Each language has its own folder, for example:
 
 ```text
 src/i18n/en/
@@ -14,6 +8,18 @@ src/i18n/fr/
 src/i18n/de/
 src/i18n/es/
 ```
+
+> [!important]
+> - Keep translation IDs exactly the same across languages.
+> - Translate values, not keys.
+> - Use `src/i18n/en/` as the source/reference dictionary.
+> - Add new English keys first, then translate them into other languages.
+> - Keep all JSON valid.
+> - Missing translations fall back to English.
+> - Remember to enable the language in `src/utils/languages.ts` if it is not already active.
+
+> [!tip]
+> [Test locally](Local-Setup-and-Testing) with `npm run dev` and `npm run build` before pushing.
 
 ## Translating an Existing Language
 
@@ -108,26 +114,4 @@ Then register it:
 
 ```ts
 { code: 'ja', name: '日本語' },
-```
-
-## Important Rules
-
-- Keep translation IDs exactly the same across languages.
-- Translate values, not keys.
-- Use `src/i18n/en/` as the source/reference dictionary.
-- Add new English keys first, then translate them into other languages.
-- Keep all JSON valid.
-- Missing translations fall back to English.
-- Remember to enable the language in `src/utils/languages.ts` if it is not already active.
-
-Test locally with:
-
-```bash
-npm run dev
-```
-
-Before pushing:
-
-```bash
-npm run build
 ```
