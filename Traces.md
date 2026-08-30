@@ -6,6 +6,29 @@
 src/content/<type>/<rarity>/<character>/<build>/traces.json
 ```
 
+## Fields
+
+- `traces`: Ordered priority groups.
+- `notes`: Optional section-level notes shown under
+  `Regarding Talents Choices:` without adding a `*` marker to any trace.
+- `traces[].items`: Traces in the same priority position. Multiple items
+  render on one line with `=`.
+- `traces[].approx`: Optional boolean. Use `true` when multiple traces are
+  close alternatives instead of exactly equal. Later items render below the
+  numbered line with `≈`.
+- `traces[].name`: Trace ID from `src/i18n/<lang>/traces.json`.
+  Current IDs are `ba`, `skill`, `ultimate`, and `talent`.
+- `items[].note`: Optional localized editorial note. Adds a `*` marker beside
+  the trace and renders in the trace notes section.
+
+> [!note]
+>
+> - Use trace IDs instead of display names when possible.
+> - Existing display strings such as `"Basic ATK"` still work, but they are not translated.
+> - Adding `note` to a talent automatically adds a `*` marker next to that trace in the trace priority list.
+> - The same `note` also automatically creates a matching note entry under `Regarding Trace Choices:`.
+> - Notes support Markdown and inline translation tokens such as `[[ability:skill]]`.
+
 ## Expected Shape
 
 ```json
@@ -40,33 +63,6 @@ src/content/<type>/<rarity>/<character>/<build>/traces.json
   ]
 }
 ```
-
-## Fields
-
-- `traces`: Ordered priority groups.
-- `notes`: Optional section-level notes shown under
-  `Regarding Talents Choices:` without adding a `*` marker to any trace.
-- `traces[].items`: Traces in the same priority position. Multiple items
-  render on one line with `=`.
-- `traces[].approx`: Optional boolean. Use `true` when multiple traces are
-  close alternatives instead of exactly equal. Later items render below the
-  numbered line with `≈`.
-- `traces[].name`: Trace ID from `src/i18n/<lang>/traces.json`.
-  Current IDs are `ba`, `skill`, `ultimate`, and `talent`.
-- `items[].note`: Optional localized editorial note. Adds a `*` marker beside
-  the trace and renders in the trace notes section.
-
-## Notes
-
-- Use trace IDs instead of display names when possible.
-- Existing display strings such as `"Basic ATK"` still work, but they are
-  not translated.
-- Adding `note` to a talent automatically adds a `*` marker next to that trace
-  in the trace priority list.
-- The same `note` also automatically creates a matching note entry under
-  `Regarding Trace Choices:`.
-- Notes support Markdown and inline translation tokens such as
-  `[[ability:skill]]`.
 
 ## Equal Priority
 
