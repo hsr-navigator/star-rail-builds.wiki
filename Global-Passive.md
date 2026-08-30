@@ -82,20 +82,14 @@ For a Remembrance character, it can similarly appear alongside memosprite:
 }
 ```
 
-## Rules
-
-- Do not place Global Passives inside abilities.
-
-- Do not place them inside elation.skills.
-
-- Do not place them inside memosprite.skills.
-
-- Global Passives do not have Trace level sliders.
-
-- Use description for normal non-scaling passive text.
-
-- Tags are optional, but "Support" is appropriate for most current Global Passives.
-
-- Passive IDs should use kebab-case.
-
-- Current examples include Castorice and Silver Wolf LV.999.
+> [!note]
+>
+> - **Do not place Global Passives inside abilities, elation.skills or memosprite.skills.**
+>
+> - Global Passives do not have Trace level sliders.
+>
+> - Use description for normal non-scaling passive text.
+>
+> - Tags are optional, but "Support" is appropriate for most current Global Passives.
+>
+> - Passive IDs should use kebab-case.
