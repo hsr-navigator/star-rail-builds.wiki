@@ -164,8 +164,8 @@ as an approximate alternative with `≈`.
 This renders as:
 
 ```txt
-2. Genius of Brilliant Stars (4)
-   ≈ Poet of Mourning Collapse (4)
+2 Genius of Brilliant Stars (4)
+≈ Poet of Mourning Collapse (4)
 ```
 
 ### Choose Entry
@@ -194,7 +194,7 @@ approximate alternatives, then a `Choose Two` label.
 This renders as:
 
 ```txt
-3. Messenger Traversing Hackerspace (2)
+3 Messenger Traversing Hackerspace (2)
    Sacerdos Relived Ordeal (2)
    Warrior Goddess of Sun and Thunder (2)
    Choose Two
