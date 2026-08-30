@@ -247,6 +247,7 @@ Strings are usually more useful because HSR stat targets often need:
 +
 %
 ~
+.0
 ranges
 ```
 
