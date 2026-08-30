@@ -5,7 +5,7 @@ These files are for contributor to read and understand how the JSONs must be wri
 
 > [!important]
 > Data and i18n Files
-> Shared gameplay data lives in [/data](https://github.com/coffinn/star-rail-builds/wiki/Data). Use it for reusable
+> Shared gameplay data lives in [/data](Data). Use it for reusable
 weapon data and artifact set effects. **Do not put build rankings or build notes**
 **there.**
 
@@ -197,7 +197,7 @@ labels referenced by inline translation tokens.
 ## Inline Translation Tokens
 
 For the full token rules and examples, read
-[Inline Translation Tokens](https://github.com/coffinn/star-rail-builds/wiki/i18n#inline-translation-tokens).
+[Inline Translation Tokens](i18n#inline-translation-tokens).
 
 Editorial text can reference i18n IDs:
 
