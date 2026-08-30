@@ -47,7 +47,7 @@ src/content/<type>/<rarity>/<character>/<build>/light-cones.json
 - `items[]`: Light cone i18n IDs or aliases, either as plain strings or as objects.
 - `items[].name`: Light cone i18n ID or alias. Required when the item needs an
   object for `superimposition` or `note`.
-- `items[].refinement`: Optional refinement rank. Use a number for exact
+- `items[].superimposition`: Optional refinement rank. Use a number for exact
   refinements, such as `5`, or a string for ranges, such as `"4+"`.
 - `items[].note`: Optional localized editorial note. Adds a `*` marker beside
   the light cone and renders in the light cone notes section.
