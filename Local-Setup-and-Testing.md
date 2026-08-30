@@ -108,7 +108,7 @@ npm run dev
 The terminal will print a local address, usually similar to `http://localhost:4321/`. Open that address in your browser to preview your changes.
 
 > [!tip]
-> Keep the terminal running while using the development site. To stop the development server, press `Ctrl + C`
+> Keep the terminal running while using the development site. To stop the development server, press <kbd>Ctrl</kbd> + <kbd>C</kbd>
 
 7. ## Recommended Check Before Submitting
 
