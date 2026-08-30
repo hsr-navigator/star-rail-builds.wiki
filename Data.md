@@ -7,8 +7,8 @@ are written. It is where reusable item data lives: weapon stats, weapon passives
 and artifact set effects.
 
 > [!note]
-> The site combines this data with [`src/i18n`](https://github.com/coffinn/star-rail-builds/wiki/i18n) dictionaries and the build JSONs in
-[`src/content`](https://github.com/coffinn/star-rail-builds/wiki/Content) to display localized names, popovers, and build sections. Matching static item images live separately under [`src/assets`](https://github.com/coffinn/star-rail-builds/wiki/Assets)
+> The site combines this data with [`src/i18n`](i18n) dictionaries and the build JSONs in
+[`src/content`](Content) to display localized names, popovers, and build sections. Matching static item images live separately under [`src/assets`](Assets)
 ## Folder Layout
 
 ```txt
@@ -61,7 +61,7 @@ Artifact sets work the same way:
 Gameplay data can contain localized effect text directly, such as weapon
 passives or artifact set effects.
 
-Names do not live here. Names live in [`src/i18n/<lang>/*.json`](https://github.com/coffinn/star-rail-builds/wiki/i18n).
+Names do not live here. Names live in [`src/i18n/<lang>/*.json`](i18n).
 
 > [!note] 
 > When adding localized effect text:
@@ -80,7 +80,7 @@ Edit this folder when you need to add or fix reusable gameplay data, such as:
 - an incorrect relic set rarity;
 - a new character, light cone, or relic set used by build content.
 
-Use the [item image commands](https://github.com/coffinn/star-rail-builds/wiki/Assets#item-images) when that ID also needs a local image.
+Use the [item image commands](Assets#item-images) when that ID also needs a local image.
 
 > [!important]
 > Do not edit this folder for build rankings, character notes, or translation-only
