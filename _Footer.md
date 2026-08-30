@@ -1,1 +1,1 @@
-[License](star-rail-builds/main/LICENSE.md)
+[License](star-rail-builds/blob/main/LICENSE.md)
