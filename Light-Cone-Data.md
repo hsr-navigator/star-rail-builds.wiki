@@ -19,3 +19,20 @@ A Light Cone entry can include:
 
 Effect text can use `{{value}}` placeholders. The popover replaces these with
 the correct superimposition values.
+
+## 1. Numbers and Strings
+
+When adding stats, both numbers and strings are supported. For example:
+```
+"s1": [
+    8,
+    "3.0"
+],
+"s2": [
+    9,
+    "3.5"
+],
+...
+```
+
+Strings are required to display any decimals ending with `.0`, such as `"3.0"`. If `3.0` would be used instead, the trailing zero would be removed, displaying `3`.
