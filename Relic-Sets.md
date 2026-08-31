@@ -269,7 +269,8 @@ This renders as:
 2. Sacerdos Relived Ordeal (2) and Sacerdos Relived Ordeal (2) / Warrior Goddess of Sun and Thunder (2) [Choose One]
 ```
 
-Do not put `items` or `choose` directly on a `relic_sets[]` entry.
+> [!warning]
+> Do not put `items` or `choose` directly on a `relic_sets[]` entry.
 They must be inside `relic_sets[].groups[]`.
 
 ## Conditional Sets
