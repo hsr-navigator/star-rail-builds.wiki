@@ -21,7 +21,7 @@ Avoid assuming characters will be used with each other when adding notes.
 |"While Elation DMG is not affected by ATK, _Lushaka, the Sunken Seas_ can be used if Sparxie is on the team since she has a trace that converts ATK into Elation DMG."| "While Elation DMG is not affected by ATK, Lushaka, the Sunken Seas can contribute to Sparxie's ATK conversion trace."
 
 > [!tip]
-> Be consistent when referring to light cones.
+> Try to be consistent when referring to light cones. I.e. avoid mixing `S1` and `<signature-light-cone-name>`, pick one or write it out in full when applicable like so `S1: <signature-light-cone-name>`
 
 ## Abilities, Stats and Keywords
 Use proper terms as found in game, wrap keywords in qoutes <kbd>"</kbd> when applicable. i.e. 
