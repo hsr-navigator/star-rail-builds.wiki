@@ -10,7 +10,10 @@ Recommended Stats appear in the same recommendation row as:
 - Recommended Stats
 
 The system supports both **Baseline** and **Recommended** values. Either value can be omitted if a character only needs one meaningful target.
-
+> [!note]
+> Based on various team opinions, we officially retire "Baseline" stat recommendations and only have - Recommended Stats (able to complete all normal endgame mode MOC12/PF4/AS4) Ideal Stats (Starward+)
+> 
+> Baseline stat recommendations are frankly just not viable anymore with current state of endgame and HP inflation, we end up recommending further improvement because it will struggle to clear comfortably anyway.
 ---
 
 ## 1. Create `recommended-stats.json`
