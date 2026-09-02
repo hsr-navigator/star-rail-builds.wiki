@@ -11,6 +11,11 @@ content/
 
 ## Changelog
 ## Credits
+> [!note]
+> **DO NOT** copy the overviews guide credits
+
+When adding contributor names to credits page use Discord Usernames if possible. For external references use whatever is most appropriate.
+
 ## FAQ
 Frequently Asked Questions should be formated like so:
 ```json
