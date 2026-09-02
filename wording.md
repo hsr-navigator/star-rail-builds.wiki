@@ -1,6 +1,12 @@
 # Website Wording and Formatting
 Since the website has no limitations on space, there is no reason to needlessly abbreviate terms, write everything in full. Avoid redundant information to minimize clutter.
 
+> [!note]
+> [Inline translation tokens](i18n#inline-translation-tokens) can be used instead of manually inputting labels.
+
+### Unicode Characters
+Unicode characters are allowed and encouraged, ie `⇆`(U+21C6) instead of `<->`
+
 ## Character Names
 Use official names as found in game, i.e. 
 |✅ Do | ❌ Don't|
@@ -18,20 +24,53 @@ Avoid assuming characters will be used with each other when adding notes.
 
 |✅ Do | ❌ Don't|
 |-|-|
-|"While Elation DMG is not affected by ATK, _Lushaka, the Sunken Seas_ can be used if Sparxie is on the team since she has a trace that converts ATK into Elation DMG."| "While Elation DMG is not affected by ATK, Lushaka, the Sunken Seas can contribute to Sparxie's ATK conversion trace."
+|"While Elation DMG is not affected by ATK, _Lushaka, the Sunken Seas_ can be used if Sparxie is on the team since she has a trace that converts ATK into Elation DMG." | "While Elation DMG is not affected by ATK, Lushaka, the Sunken Seas can contribute to Sparxie's ATK conversion trace."
 
 > [!tip]
 > Try to be consistent when referring to light cones. I.e. avoid mixing `S1` and `<signature-light-cone-name>`, pick one or write it out in full when applicable like so `S1: <signature-light-cone-name>`
 
 ## Abilities, Stats and Keywords
-Use proper terms as found in game, wrap keywords in qoutes <kbd>"</kbd> when applicable. i.e. 
+Use proper terms as found in game, wrap keywords in qoutes <kbd>"</kbd> when applicable. Try to be specific when resource is mentioned, i.e. `240 cost ultimate` is mildly confusing, use `240 Energy cost Ultimate` instead.
+
+Use `Main Stat` instead of `mainstat`
+
+### Example labels
+A non-exhaustive list of acceptable and unacceptable labels:
+
+#### Ability
+|Type |✅ Do | ❌ Don't|
+|-|-|-|
+| Basic Attack|`Basic ATK` | `Basic Attack`
+| Skill| `Skill` | `skill`
+| Ultimate| `Ultimate` | `ult`, `ultimate`
+| Talent| `Talent` | `talent`
+| Technique| `Technique` | `techinque`
+| Unique | `Global Passive`| `GP` 
+
+#### Stats
+|✅ Do | ❌ Don't|
+|-|-|
+| `ATK`, `DEF` | `attack`, `def`
+| `CRIT Rate`| `cr`, `crit rate`
+| `CRIT DMG` | `CRIT Damage` , `CD`
+| `Elation DMG`| `elation dmg`
+| `SPD` | `speed`, `spd`
+
+#### Keywords
 | Type |✅ Do | ❌ Don't|
 |-|-|-|
-| Abillity type| `Basic ATK` | `Basic Attack`
-| Stat | `CRIT DMG` | `CRIT Damage` , `CD`
-| Game modes | `Memory of Chaos` | `MOC`
-| Keyword - Mechanic | `Punchline` | `punchline`
-| Keyword - Character | `"Hidden MMR"` | `HMMR`
+| Path Mechanic | `Punchline` | `punchline`
+| Common Kit Mechanic | `Follow-Up ATK` | `fua`, `Follow-up ATK`, `follow-up attack`
+| Character Specific Mechanics | `"Hidden MMR"` | `HMMR`
 
 ## Miscellaneous Terms
-Use commonly recognizable terms and be consistent. I.e. "carry" and “DPS” mean the same so pick one and don’t switch between the two.
+
+### In-game terminology
+
+Refer to game modes by their official names, i.e. `Memory of Chaos` instead of `MOC`
+
+Refer to eidolon and light cones as `Eidolon` and `Light Cone`, eidolon and signature light cones levels as `E<num>` and `S<num>` respectively (i.e. `E1`, `S1`, etc... )
+
+### Community-made terminology
+
+Use commonly recognizable terms for things not covered in this page, be consistent. I.e. Use “DPS” instead of "Carry"
