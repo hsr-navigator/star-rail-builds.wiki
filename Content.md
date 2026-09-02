@@ -12,31 +12,11 @@ weapon data and artifact set effects. **Do not put build rankings or build notes
 ## Folder Layout
 
 Character content is organized by element, rarity, character slug, then build
-slug:
-
-```txt
-src/content/<type>/<rarity>/<character>/<build>/
-```
-
-Example:
+slug `src/content/<type>/<rarity>/<character>/<build>/`. Example:
 
 ```txt
 src/content/quantum/5/silver-wolf/support/
 ```
-
-Character metadata lives inside the character folder. Matching local images
-mirror that path under `src/assets/character-assets`:
-
-```txt
-src/content/quantum/5/silver-wolf/metadata.json
-src/assets/character-assets/quamtum/5/silver-wolf/splash_art.png
-src/assets/character-assets/quantum/5/silver-wolf/portrait.png
-```
-
-`metadata.json` is used for character display data and the home page character
-filters. Character images render only from the matching local WebP files under
-`src/assets/character-assets`.
-
 Build-level files live inside each build folder:
 
 ```txt
@@ -47,6 +27,9 @@ src/content/quantum/5/silver-wolf/support/relic-sets.json
 src/content/quantum/5/silver-wolf/support/relic-substats.json
 src/content/quantum/5/silver-wolf/support/traces.json
 ```
+
+> [!note]
+> Character metadata lives inside the character folder `src/content/<Element>/<Rarity>/<Character>/metadata.json`. It's used for character > display data and the home page character filters, matching local images mirror that path under [`src/assets/character-assets`](Assets). Character images render only from the matching local WebP files.
 
 ## Character Defaults and Build Overrides
 
