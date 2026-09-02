@@ -7,7 +7,6 @@
     </summary>
     <ol>
         <li><a href="https://github.com/coffinn/star-rail-builds/wiki/Local-Setup-and-Testing">Local Setup and Testing</a></li>
-        <li><a href="https://github.com/coffinn/star-rail-builds/wiki/wording">Website Wording</a></li>
     </ol>
 </details>
 <details open>
@@ -51,6 +50,7 @@
         <a href="https://github.com/coffinn/star-rail-builds/wiki/Content">Content</a>
     </summary>
     <ol>
+        <li><a href="https://github.com/coffinn/star-rail-builds/wiki/wording">Website Wording</a></li>
         <li>
         <details open>
             <summary>builds</summary>
