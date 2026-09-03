@@ -56,6 +56,7 @@
             <summary>builds</summary>
             <ol>
                 <li><a href="https://github.com/coffinn/star-rail-builds/wiki/Build-Notes">Build Notes</a></li>
+                <li><a href="https://github.com/coffinn/star-rail-builds/wiki/Note-Group">Note Group</a></li>
                 <li><a href="https://github.com/coffinn/star-rail-builds/wiki/Light-Cones">Light Cones</a></li>
                 <li><a href="https://github.com/coffinn/star-rail-builds/wiki/Relic-Sets">Relic Sets</a></li>
                 <li><a href="https://github.com/coffinn/star-rail-builds/wiki/Traces">Traces</a></li>
