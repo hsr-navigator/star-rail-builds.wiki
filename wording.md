@@ -7,9 +7,6 @@ Since the website has no limitations on space, there is no reason to needlessly 
 ### Unicode Characters
 Unicode characters are allowed and encouraged as it makes the text look cleaner, i.e. do `⇆`(U+21C6) instead of `<->`
 
-## Notes
-If any ability is supposed to be spammed, do not capitalize “spam”.
-
 ## Character
 ### Names
 Use official names as found in game, i.e. 
@@ -30,7 +27,7 @@ When noting Type/Path conditional Light Cones/Planar Ornaments use:
 When mentioning any specific major trace A2/A4/A6, write it as `A2 Trace: [Trace name]`
 
 ## Relics and Light Cone
-Mark relics/ light cones/ planars with either **bold** or _italics_ to make it easier to differentiate in notes, since a lot of them are phrases or descriptive names that can blend into the rest of the informative text. 
+A lot of item names are phrases or have names that sound like phrases which can easily blend into the rest of the actually informative text, mark relics/ light cones/ planars with either **bold** or _italics_ to make it easier to differentiate in notes. 
 
 Avoid assuming characters will be used with each other when adding notes.
 
@@ -42,12 +39,12 @@ Avoid assuming characters will be used with each other when adding notes.
 > Make sure to specify which “S1” you are referring to, even if it is the character’s own Light cone, eg. “S1: Before Dawn”. Several characters have an S1 as their recommended Light Cone, but it’s not their own so instead of only specifying.
 
 ## Abilities, Stats and Keywords
+When mentioning ability rotations if any ability is supposed to be spammed, do not capitalize “spam”.
+
 Use proper terms as found in game, wrap keywords in qoutes <kbd>"</kbd> when applicable. Try to be specific when resource is mentioned, i.e. `240 cost ultimate` is mildly confusing, use `240 Energy cost Ultimate` instead.
 
-Use `Main Stat` instead of `mainstat`
-
 ### Example labels
-A non-exhaustive list of acceptable and unacceptable labels:
+Below is a non-exhaustive list of acceptable and unacceptable labels:
 
 #### Ability
 |Type |✅ Do | ❌ Don't|
@@ -62,6 +59,7 @@ A non-exhaustive list of acceptable and unacceptable labels:
 #### Stats
 |✅ Do | ❌ Don't|
 |-|-|
+| `Main Stat` | `mainstat`
 | `ATK`, `DEF` | `attack`, `def`
 | `CRIT Rate`| `cr`, `crit rate`
 | `CRIT DMG` | `CRIT Damage` , `CD`
