@@ -329,3 +329,6 @@ Example with the same note translated in different languages:
   }
 }
 ```
+
+### Note Group
+`note_group` groups similar notes across multiple json files.
