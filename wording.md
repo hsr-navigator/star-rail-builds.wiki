@@ -5,9 +5,13 @@ Since the website has no limitations on space, there is no reason to needlessly 
 > [Inline translation tokens](i18n#inline-translation-tokens) can be used instead of manually inputting labels.
 
 ### Unicode Characters
-Unicode characters are allowed and encouraged, ie `⇆`(U+21C6) instead of `<->`
+Unicode characters are allowed and encouraged as it makes the text look cleaner, i.e. do `⇆`(U+21C6) instead of `<->`
 
-## Character Names
+## Notes
+If any ability is supposed to be spammed, do not capitalize “spam”.
+
+## Character
+### Names
 Use official names as found in game, i.e. 
 |✅ Do | ❌ Don't|
 |-|-|
@@ -16,6 +20,14 @@ Use official names as found in game, i.e.
 
 > [!tip]
 > When writing notes, refrain from repeating the character’s name over and over again, it makes it very stiff to read and we do not need a reminder every sentence; Make use of pronouns when writing
+
+### Path and Type
+When noting Type/Path conditional Light Cones/Planar Ornaments use:
+* This can only be used if the wearer is of the same Type as the Main DPS. 
+* This can only be used if the wearer is of the same Path as the Main DPS. 
+
+### Traces
+When mentioning any specific major trace A2/A4/A6, write it as `A2 Trace: [Trace name]`
 
 ## Relics and Light Cone
 Mark relics/ light cones/ planars with either **bold** or _italics_ to make it easier to differentiate in notes, since a lot of them are phrases or descriptive names that can blend into the rest of the informative text. 
@@ -27,7 +39,7 @@ Avoid assuming characters will be used with each other when adding notes.
 |"While Elation DMG is not affected by ATK, _Lushaka, the Sunken Seas_ can be used if Sparxie is on the team since she has a trace that converts ATK into Elation DMG." | "While Elation DMG is not affected by ATK, Lushaka, the Sunken Seas can contribute to Sparxie's ATK conversion trace."
 
 > [!tip]
-> Try to be consistent when referring to light cones. I.e. avoid mixing `S1` and `<signature-light-cone-name>`, pick one or write it out in full when applicable like so `S1: <signature-light-cone-name>`
+> Make sure to specify which “S1” you are referring to, even if it is the character’s own Light cone, eg. “S1: Before Dawn”. Several characters have an S1 as their recommended Light Cone, but it’s not their own so instead of only specifying.
 
 ## Abilities, Stats and Keywords
 Use proper terms as found in game, wrap keywords in qoutes <kbd>"</kbd> when applicable. Try to be specific when resource is mentioned, i.e. `240 cost ultimate` is mildly confusing, use `240 Energy cost Ultimate` instead.
@@ -55,7 +67,7 @@ A non-exhaustive list of acceptable and unacceptable labels:
 | `CRIT DMG` | `CRIT Damage` , `CD`
 | `Elation DMG`| `elation dmg`
 | `SPD` | `speed`, `spd`
-
+| `DMG Reduction` | `damage reduction`, `reduced damage`
 #### Keywords
 | Type |✅ Do | ❌ Don't|
 |-|-|-|
