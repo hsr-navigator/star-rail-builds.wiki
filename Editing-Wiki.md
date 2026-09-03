@@ -1,6 +1,15 @@
 # Editing the Wiki
 
+To get started, clone the wiki:
+```
+https://github.com/coffinn/star-rail-builds.wiki.git
+```
+
 ## Formatting
+
+### Markdown
+
+### MediaWiki
 
 ## Adding images
 
