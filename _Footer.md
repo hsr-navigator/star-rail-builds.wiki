@@ -1,1 +1,0 @@
-[License](https://github.com/coffinn/star-rail-builds/blob/main/LICENSE.md)
