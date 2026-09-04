@@ -1,5 +1,8 @@
 # Note Group
 `note_group` groups similar notes across multiple json files in a build.
+> [!important]
+> If multiple notes exist in a build group the site may display both notes.
+
 ## Usage
 ```json
 {
