@@ -1,5 +1,8 @@
 # Editing the Wiki - Markdown
 
+> [!tip]
+> Github's markdown interpreter is able to parse most HTML tags.
+
 ## Formatting
 
 ### Alerts
@@ -23,7 +26,6 @@ Alerts, also sometimes known as callouts or admonitions, are a Markdown extensio
 
 ## Adding images
 
-### Markdown
 Use Markdown `![alt](path-to-image)`. For example, `![alt](m4_sopmod_ii_jr.png)` yields:
 ![alt](m4_sopmod_ii_jr.png)
 
