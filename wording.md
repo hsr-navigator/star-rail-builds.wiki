@@ -1,8 +1,9 @@
-# Website Wording and Formatting
-Since the website has no limitations on space, there is no reason to needlessly abbreviate terms, write everything in full. Avoid redundant information to minimize clutter.
+# General Wording Information
+Since the website has no limitations on space, there's no reason to abbreviate any terms. Write everything using their full names and make sure that you are using the proper capitalization for (Main) Stats/Planar Ornaments/Relics/Light Cones/Characters etc.
 
 > [!note]
-> [Inline translation tokens](i18n#inline-translation-tokens) can be used instead of manually inputting labels.
+> A lot of item names are phrases or have names that sound like phrases which can easily blend into the rest of the actually informative text. Mark Planar Ornaments/Relics/Light Cones with [inline translation tokens](i18n#inline-translation-tokens) for clarity.
+
 
 ### Unicode Characters
 Unicode characters are allowed and encouraged as it makes the text look cleaner, i.e. do `⇆`(U+21C6) instead of `<->`
@@ -16,7 +17,7 @@ Use official names as found in game, i.e.
 | `Trailblazer: Elation` | `Elation Trailblazer`
 
 > [!tip]
-> When writing notes, refrain from repeating the character’s name over and over again, it makes it very stiff to read and we do not need a reminder every sentence; Make use of pronouns when writing
+> When writing notes, make use of pronouns to avoid repeating the character’s name over and over again, as it makes the text look stiff and repetitive.
 
 ### Path and Type
 When noting Type/Path conditional Light Cones/Planar Ornaments use:
@@ -24,7 +25,7 @@ When noting Type/Path conditional Light Cones/Planar Ornaments use:
 * This can only be used if the wearer is of the same Path as the Main DPS. 
 
 ### Traces
-When mentioning any specific major trace A2/A4/A6, write it as `A2 Trace: [Trace name]`
+When mentioning any specific major trace A2/A4/A6, write it as `A2 Trace [Trace name]`
 
 ## Relics and Light Cone
 A lot of item names are phrases or have names that sound like phrases which can easily blend into the rest of the actually informative text, mark relics/ light cones/ planars with either **bold** or _italics_ to make it easier to differentiate in notes. 
@@ -36,12 +37,12 @@ Avoid assuming characters will be used with each other when adding notes.
 |"While Elation DMG is not affected by ATK, _Lushaka, the Sunken Seas_ can be used if Sparxie is on the team since she has a trace that converts ATK into Elation DMG." | "While Elation DMG is not affected by ATK, Lushaka, the Sunken Seas can contribute to Sparxie's ATK conversion trace."
 
 > [!tip]
-> Make sure to specify which “S1” you are referring to, even if it is the character’s own Light cone, eg. “S1: Before Dawn”. Several characters have an S1 as their recommended Light Cone, but it’s not their own so instead of only specifying.
+> Make sure to specify which “S1” you are referring to, even if it is the character’s own Light Cone, eg. “S1 Before Dawn”. Several characters have a signature Light Cone recommended that is not their own.
 
 ## Abilities, Stats and Keywords
 When mentioning ability rotations if any ability is supposed to be spammed, do not capitalize “spam”.
 
-Use proper terms as found in game, wrap keywords in qoutes <kbd>"</kbd> when applicable. Try to be specific when resource is mentioned, i.e. `240 cost ultimate` is mildly confusing, use `240 Energy cost Ultimate` instead.
+Use proper terms as found in game, wrap keywords in quotes <kbd>"</kbd> when applicable. Try to be specific when resources are mentioned. For example `240 cost ultimate` could be confusing, so use `240 Energy cost Ultimate` instead.
 
 ### Example labels
 Below is a non-exhaustive list of acceptable and unacceptable labels:
