@@ -22,6 +22,7 @@ Build-level files live inside each build folder:
 ```txt
 src/content/quantum/5/silver-wolf/support/build-notes.json
 src/content/quantum/5/silver-wolf/support/light-cones.json
+src/content/quantum/5/silver-wolf/support/recommended-stats.json
 src/content/quantum/5/silver-wolf/support/relic-mainstats.json
 src/content/quantum/5/silver-wolf/support/relic-sets.json
 src/content/quantum/5/silver-wolf/support/relic-substats.json
